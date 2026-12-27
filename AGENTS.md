@@ -36,6 +36,20 @@ Competition: `google-verifiable-quantum-circuit-compilation`. Score = geometric 
 ## Submit
 Zip `invsqrt.kmb`, `dqi.kmb`, `dfthcsos/` at the archive root:
 `.venv/bin/kaggle competitions submit -c google-verifiable-quantum-circuit-compilation -f submission.zip -m "msg"`
+The uploaded FILE must literally be named `submission.zip` (400 FAILED_PRECONDITION otherwise — opaque bare "Bad Request").
+`kaggle competitions submissions` is 403-forbidden via API token; check scores in the web UI.
+
+## 2026-12-04 — 33.62+ bundle localized, audited, submitted (ref 59364014)
+- work33/deployed/ = scored 33.62344 bundle (goodpjw2008 zero-kick table λ46.861527858,
+  chem 244.30e6 / T12872 / Q405, invsqrt 19ac00a3 60127.79, dqi 3fb3bafb 306.42e9 (1 err at default salt)).
+- Submitted improved variant: invsqrt 648b715b (60127.70, kozy 4-byte CX redraw) +
+  dqi 3bfc0146 (305.028e9, ZERO errors at default salt, +0.05 GM) + same chem. ~33.68 expected.
+- Frontier audit: chem loaders ~1 AND above counting floor (NR-0486) — re-synthesis dead;
+  4 common-mode DQI inputs fail ALL public decoders (NR-0150); invsqrt dirty-set 33-36 tight.
+- manifest_watch: `kaggle datasets download manwithacat/vqcc-apache-public-circuits -f manifest.csv`
+  has per-file scores incl. dqi_zero_failure_cost (true cost) vs local_task_score (salt draw).
+- Remaining levers for 35 (all structural, days+): dqi 900→sub-900 qubit diet (~+0.06/qubit),
+  invsqrt 36→35 peak-window restructure (+0.32), dqi true-error-rate reduction for rep(eps).
 
 ## dfthcsos original-factorization effort (2026-10-28)
 
@@ -356,3 +370,220 @@ Architecture (see public/lukin_dqi/discovered/README.md - full math):
 - Alternating G/U refit diverges at default lr=3e-3. Checkpoints in runs/drop_r8/.
 - Conclusion: deployed fit (at all caps) needs a days-scale optimizer lineage to
   reproduce at lower word count. Chem lever closed for near-term; see plan_31.md.
+
+## invsqrt 35q migration — NEGATIVE, rigorously (2026-11-20)
+Goal: cut deployed invsqrt 19ac00a3 (36q, C 1668.6) to 35q by migrating one victim wire's
+values onto dead wires via free SWAPs. Cost = num_qubits x toffolis; SWAP/CX/X uncharged.
+- interrogate.py model: one Python int per wire, bit i = lane i over all 3,133,452 x-values;
+  "in use" = nonzero bitvector. INIT STATE MUST BE x=1..N planes (unshifted); running the
+  whole circuit on domain(22)=n=x*4^k lanes is WRONG (NORM re-normalizes, wrong records ->
+  wrong masks; produced a phantom "34-wire peak" that wasted a day).
+- Correct x-init union over 48 histories: EVERY single history peaks at 36 in-use wires;
+  ~2,800 ops have all 36 bitvectors simultaneously nonzero AND distinct (no aliasing);
+  backward dataflow liveness = 36 constant (reversible circuit + HMR phase-reads => no
+  disposable garbage wires; "dead" only means all-0).
+- Real kickmix sim spot-checks matched the model exactly once init was fixed (q30 at op1682
+  nonzero on lanes x=4..15, matching shots).
+- Migrator (SWAP-hopping) builds a parseable 35q file but fails verifier systematically:
+  at ~6,897 union-36 ops NO wire is dead -> no host for hops -> corruption.
+  CONFIRMED: 36 is a hard information-theoretic floor for this circuit under unconditional
+  routing. Only escapes: lane-split conditioned routing (record-conditioned swaps, very
+  intricate) or a new lower-working-set pipeline (weeks-scale redesign via rootgen.py).
+- artifacts: work33/inuse_xinit.npy (union mask), work33/inuse_perhist.npy,
+  work33/mask_xinit.py (fast per-op mask sim, ~5s/history), work33/mig35.pkl,
+  work33/invsqrt_35.kmb (FAILING artifact, do not submit).
+- verifier reminder: shots-per-x 16 --batch-size 64, run from data/verifiers/.
+
+## invsqrt ThemBones-generator redesign scope — MEASURED (2026-12-05)
+
+Environment: `~/qcc/ws/f9_i1/` (src, cfg, files per-cap dirs c35-c39), `~/Quantum/tools/`,
+`~/qcc/.venv` -> Kaggle-competition/.venv (py3.12), `~/qcc/data/kickmix/kickmix.so` = arm64 build.
+Public source: public/thembones_gift/gen/ (Apache-2.0, full generator tree).
+
+Measured results (all reproduced locally):
+- cap=39 emit WORKS: 40w/26,452 ops -> their width-step (r63_inv_ghost_early + inv_i39_xpair
+  + inv_i39_relabel) -> 39w/25,120 ops, 1403.4 T/shot (missing m9dev.json dev file cost ~+1.6T;
+  post-chain passes would bring ~1379 -> their released cost 63,055).
+- cap<=38 emit FAILS at two invariants: (1) q18 fcsup program needs cap-live>=2 but live=37
+  inside tag H1 (budget=max(1,cap-c.live)); (2) FC17 "row 24 skipE" undo needs 2 clean wires.
+  Variant program ch1_10and also fails. I39_CAPS per-tag raises caps, can't lower intrinsic live.
+- True peak widths (their own tool invsqrt_pp_width.py, union-over-all-inputs):
+  our deployed 19ac00a3 = 36 (proven floor last session); ThemBones emit = 39 (2852 ops at peak);
+  maoxin fb9f8e5a 37q = 37 (3384 ops at peak).
+- Per-shot Toffoli-like (256-shot measure): deployed 1433.0 -> cost ~36x1670.4 = 60,134;
+  ThemBones emit 1403.4 -> 39x~1617 = 63,055; maoxin 37q = 60,640.
+- Deployed 36q is CHEAPER than both alternatives on absolute cost. To beat 60,134:
+  need Q<=37 at C~1617, or T reduction at 36q.
+- Their affpass on our file: 0 affine sites -> no transfer. Their T advantage is diffuse
+  across the whole schedule (no single transplantable block).
+
+Verdict: their generator is NOT a config path to 36-37q. A winning file via this line
+needs new fcsup SAT-programs (budget-1 q18) + skipE undo restructure + H1/END live<=35 —
+a schedule redesign, weeks-scale, economically marginal (37q best case 59.8k ~ +0.5% invsqrt
+~ +0.1 GM). The 36-wire liveness floor of our own file remains the binding constraint.
+
+## 2026-12-27 — 37.5 program: baseline verified, loader anatomy measured
+
+Strategy (user decision): target 37.5, distributed — invsqrt <55k, dqi <280B, chem <205M
+(loader milestone <2,800/pass, distributed path 2,190, chem-only 1,758). 65/25/10 split.
+
+VERIFIED BASELINE (work33/deployed):
+- chem 244,296,642 PASS: lam 46.86, T 12,872, Q 405, brot 7, batch 5, 15 circuits.
+  loaders 3,225/pass (50% of total T). inner_prep 4,137, givens 1,950, outer 335.
+- invsqrt 60,127.83: 36q, 1,433.25 Toffoli-exec, sha 19ac00a3. Public best now
+  58,583 (36q, Atakan Aldemir line, 2026-12-26) — adoption gain only +2.6%.
+- dqi 3bfc0146: 900q, ZERO errors at default salt. Public best 304.3e9 ~= ours.
+
+PUBLIC FRONTIER CEILING: best-all-public portfolio = GM ~34.0. 37.5 needs x1.29
+beyond public — adoption cannot get there. Private breakthrough required.
+
+ANGLE TABLE STRUCTURE — MEASURED, NO FREE LUNCH:
+- angle_words (1219, 75) int64 7-bit: all 128 values used, near-uniform, GF(2)
+  rank 455/525, adjacent-row mean abs diff 50 (worse than random 42). The table
+  as-is is statistically random — no low-rank/smoothness exploit available.
+- Structure must be CREATED via joint optimization: row permutation (addresses
+  are arbitrary labels), batch J choice, gauge/quantization choices in the fit.
+
+DEPLOYED LOADER ANATOMY (angle_k_0.kmb, others similar):
+- 42,855 instructions but only 245 static CCX; CX 34,746 (free), CZ 5,367,
+  Z 2,229, HMR 147, X 121. 128 qubits (11 sel + 35 persistent + 82 temp).
+- goodpjw2008 zero-kick table already implements multiplicative-complexity
+  minimisation + HMR measurement erasure. 245/ckt vs naive unary iteration
+  ~1219 = already 5x beyond textbook QROM.
+- Getting to 146/ckt (2,190/pass) needs another -40% multiplicative complexity:
+  genuine research, exactly what arXiv 1908.01609 addresses.
+
+KEY CONTRACT FACTS (scoreinfra/circuits.py):
+- arbitrary-address access required; sequential-only loaders are spec-invalid
+  (the Finding-A trap). Verifier simulates EVERY address x 64 shots, forward
+  then reverse; workspace must return |0>, selection unchanged, no phase flip,
+  deterministic per address. Cost = mean executed Toffoli-like over fwd+rev.
+- batch J is OUR choice (verifier reads it from circuit registers); brot=7 fixed
+  by quantization; selection width fixed at ceil(log2(1219))=11.
+
+## 2026-12-27 — 37.5 campaign: harness built, mechanism fully decoded, synthesis problem sharply defined
+
+### Phase 1+2 COMPLETE (chemcomp/)
+- `chemcomp/harness.py`: cost-model harness VALIDATED — reproduces deployed chem cost
+  244,296,643 vs official 244,296,642 (1-unit rounding) and exact GM 33.62.
+  `score_loaders(circuits, shapes, lambda_eff)` gives full T/Q breakdown; `projected_gm` for portfolio math.
+- `chemcomp/compiler.py`: v0 naive unary-iteration compiler — CORRECT end-to-end
+  (forward delta-encoding, reverse self-inverse clearing verified in-circuit).
+  Key API: `builder.unary_iteration(sel)` cursor, `cursor.move_to(a)` then `cursor.match_qubit`.
+- `chemcomp/jscan_v0.json`: J-scan on naive compiler. loaders/pass = 1219 x ceil(75/J):
+  J=3: 30,600/Q391 | J=5: 18,360/Q405 | J=9: 11,016/Q433 | J=15: 6,120/Q475 (score 415M).
+  Iteration amortizes linearly with width; +7 persistent qubits per extra word.
+  Width cap analysis: selection 11 + J*7 words + workspace W <= 128 -> W <= 117-7J
+  (J=5: W=82, J=9: W=54, J=15: W=12 — wide batches starve monomial workspace).
+
+### Decisive structural findings (change the whole problem)
+1. VERIFIER DOES NOT COMPARE WORDS TO NPZ. It recovers words from the circuits and
+   evaluates chemistry metrics on whatever is loaded. angle_words in npz is stale —
+   `work33/recovered_words.npy` (the deployed circuits' actual words) is the reference.
+   -> THE LOADED WORDS THEMSELVES ARE A FREE DESIGN VARIABLE within error_1/error_2 <= 20mHa.
+2. CONTRACT: word registers NOT cleared between circuits — ANGLE_k transforms batch k-1
+   into batch k (delta-XOR encoding). Self-inverse circuits satisfy reverse pass automatically.
+   Previous-batch bits are available as FREE COMPUTE INPUTS (already-paid nonlinear functions).
+3. CONDITIONAL EXECUTION IS A DEAD LEVER: kickmix has no H gate and Z_POW banned, so all
+   qubits stay Z-basis-valued; HMR measures X-basis -> outcomes ALWAYS 50/50 random,
+   uncorrelated with data. Bits can never carry data-dependent values. Deployed circuit
+   confirmed: only b0, used solely for HMR phase corrections (CZ/Z conditional, all free).
+   CCX count is a hard static count. THE ENTIRE GAME IS STATIC AND-XOR DAG SYNTHESIS.
+4. Deployed loader anatomy (angle_k_0): 245 CCX (varies 199-245 by batch, cheapest at
+   multiples of 3 — angle-triple structure), 147 HMR free erasures, 34,746 free CX.
+   Structure = shared degree-2 AND-DAG: pair-products of selection bits into workspace,
+   reused across outputs; final CCXs write products directly into word bits.
+   Uses ALL 128 qubits (workspace matters). Cost = number of AND nodes.
+5. THE SYNTHESIS IS NOT MONOMIAL COVERING: random-function MC counting argument shows
+   sum-of-monomials can't reach 7 ANDs/output. Deployed exploits general arithmetic
+   circuits over GF(2) — products of XOR-sums (linear algebra free). Naive greedy
+   monomial cover (chemcomp/synth.py) can't even start: every monomial has ~zero
+   initial gain on 50%-dense random targets.
+
+### Open research problems in priority order
+A. DECOMPILE deployed AND-DAG into explicit graph — extract exact sharing structure,
+   factors-vs-monomials statistics, workspace schedule. Mechanical reverse-engineering,
+   tells us the exact bar and method. THEN build a synthesizer that beats it.
+B. Row permutation is free (relabel factorization indexing consistently) and unexplored
+   by deployed solution — changes delta functions completely.
+C. Quantization-aware word selection: words are free within error gates — choose words
+   to minimize synthesis MC (the true joint optimization).
+D. J width joint choice with workspace tradeoff (W <= 117-7J).
+
+### Corrected harness facts
+- correctness check now compares against recovered_words.npy (exact-match safe proxy).
+- shots_per_address=4 sufficient for cost screening; 64 needed for final acceptance
+  (measurement-kickback fuzzing is probabilistic).
+
+## 2026-12-27 (pm) — decompilation COMPLETE: mechanism, slack, gauge freedom measured
+
+### Deployed loader DAG anatomy (chemcomp/decompile.py, stats in decompile_stats.json)
+- Per-circuit AND nodes = static Toffoli count exactly (199-245, mean 215 = executed cost).
+- ZERO redundant nodes — CSE already perfect, no dedup win available. Negative result, recorded.
+- ~97% of nodes have affine (XOR-sum) operands — arithmetic-circuit synthesis, NOT monomial covering.
+- Extreme output sharing: ~all nodes shared across outputs (fanout mean ~17 of 35 outputs);
+  each output bit = XOR of ~122 nodes + literals + previous word value.
+- Structure: flat product-basis. outputs = GF(2)-linear combinations of a shared 199-245 element
+  product basis; each product = (affine form)(affine form), 78% of operands reference prior nodes.
+- Operand literal-count histogram modes: 1 (131), then 3-6 literals.
+- Workspace actually used: q46-q82 (~37 lanes) though circuit declares 128 (free under heuristic-temp 287).
+- Cross-circuit reuse of previous-batch bits as product controls: only 2-16 uses per circuit —
+  UNDEREXPLOITED lever (previous-batch vectors are free, already-paid nonlinear functions of sel).
+
+### Error gates are EXACTLY saturated (chemcomp/chem_eval.py)
+- deployed words: error_1 = 0.01999999996, error_2 = 0.01999999996 — both within 4e-11 of the 0.02 cap.
+  No slack to spend. lambda_eff 46.8615, E_gap 3.9149, Lambda 282.42.
+- THEREFORE: quantization lever = gauge-equivalent re-representation, not error spending:
+  verifier docs confirm error_1 invariant under row order AND SIGN of one-body vectors
+  (paired to eigenvectors by |overlap| assignment). Sign flips = adding half-turn (MSB flip)
+  to one angle in the row's Givens chain — preserves chemistry EXACTLY, changes loaded bits.
+- tree_edges is in the npz: (75,2). evaluate_words cost ~30s in venv.
+
+### The synthesis problem is now exactly formulated
+  Given 35 target bitvectors over 1219 care cells (delta functions), find minimum-size
+  product basis P (each element = pointwise AND of two affine combinations of literals/prior
+  products) such that every target is in span(F + P), where F = free literals + constant +
+  previous-batch vectors. Deployed baseline: |P| = 199-245 per batch, total 3,225/pass.
+  Targets: 2,900 initial / 2,600 strong / 2,400 major / 2,190 primary.
+- Naive error-reduction greedy CANNOT bootstrap (every candidate product has ~zero initial
+  gain on 50%-dense random targets). Their constructor must use algebraic or search-based
+  methods (e.g. local search over affine forms with exact-span constraint).
+
+## 2026-12-27 (late) — portfolio vetting + synthesis negative results
+
+### Portfolio vetting (maoxin123/vqcc-open-challenge-33794-bundle)
+- invsqrt cleanroom_r24_slot1 q36: PASS 59,357.11 (16-shot mode) — sha bb1ada0be6
+  NOTE: worst_error_over_tolerance 0.9998 — MARGINAL (fail at >=1.0). NOT the same
+  sha as knightfork-audited 4638f8b96615. Full 64-shot verification needed before submit.
+- chem dfthcsos: PASS 244,111,998 (T 12,862, Q405, loaders 3,220/pass — same lineage
+  as deployed, error_1 0.01999 error_2 0.01999). XOR-arbitrary-address semantics PASS
+  via official verifier. +0.08% vs deployed. USES OWN submission.npz (angle words differ).
+- dqi M28_Q900: INELIGIBLE — 3.5B instructions > 2B cap (12GB file). Dead.
+- syed3000 invsqrt: 43 qubits — dominated.
+- Projected GM with invsqrt 59,357 + chem 244.11M + deployed dqi 305.03e9: ~33.8.
+
+### Synthesis negative results (measured, do not re-pursue)
+- Deployed product networks are TIGHT: rank 245/245, zero removable nodes under
+  exact span-preservation (chemcomp/dagedit.py). Direct DAG editing/CSE dead.
+- Annealing on span-distance objective: flat landscape, 50 products reduce total
+  distance by only ~5% (chemcomp/anneal.py). Dead in current form.
+- Deployed construction topology: two-stage — (1) shared monomial scaffold of
+  degree-2/3 pair products with fanouts up to ~50, (2) factored products-of-sums
+  whose Boolean expansions cover multiple needed monomials per AND gate.
+  Replication requires the factored-covering algorithm — the research core.
+- Cost varies by batch position (199-245), multiples of 3 cheapest (angle-group
+  alignment); corr(cost, bitstd)=0.38 weak signal.
+
+### Remaining active paths (priority order)
+1. Portfolio lock-in pending full invsqrt verification (tools/pack34.py ready).
+2. Synthesizer replication: factored-covering search — the research core, day-gated.
+3. Transformation levers (row permutation, gauge, quantization) — need synthesizer
+   or proxy oracle. angle-group alignment hint: batch boundaries at multiples of 3
+   compress better — suggests ANGLE-ORDER freedom within factorization semantics.
+
+### SUBMITTED ref 60543955 (2026-12-27) — improved portfolio ~33.8 expected
+- invsqrt bb1ada0be6 (maoxin cleanroom q36, full-strength verified 59,357.17, 200M shots,
+  margin 0.019% under error tolerance — deterministic pass but thin).
+- chem maoxin lineage 244.11M (XOR-arbitrary PASS, official verifier).
+- dqi 3bfc0146 zero-error (unchanged). submission.zip = submission34.zip backup.
+- 4 submissions remaining today. Score TBD in web UI (API 403).

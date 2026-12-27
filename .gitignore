@@ -3,3 +3,12 @@ api-key
 *.zip
 __pycache__/
 .DS_Store
+
+# large working/download dirs (reproducible artifacts)
+work33/
+dl/
+dqi_variants/
+lamopt_run/
+midcomp_dataset/*.kmb
+midcomp_dataset/*.npz
+midcomp_dataset/*.verify.json
