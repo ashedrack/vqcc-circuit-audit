@@ -1,0 +1,3 @@
+Copyright 2026 Syed Asad Ali. Licensed under Apache-2.0. Credits: Syed Asad Ali, working with a team of AI agents (GPT-6 Astra Pro, Gemini 4 Argon, Fable 5.2, Mythos 5.2 and Opus 5.5), with Claude Science supporting the research.
+{"label": "[modelled] limits and estimate", "cap_mib": 800, "estimate_mib": 270, "timeout_s": 60.0, "RLIMIT_AS": "current limit exceeds maximum limit", "argv": ["arch", "-arm64", "/Users/asad.ali/Quantum-Kaggle/.venv/bin/python", "product_rows/gate_layout.py", "arrange", "gauge_single_1"]}
+{"label": "[measured]", "status": 0, "seconds": 0.0917939170030877, "peak_mib": 34.609375, "stop": null}

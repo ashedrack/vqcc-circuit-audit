@@ -1,0 +1,18 @@
+{
+  "copyright": "Copyright 2026 Syed Asad Ali. Licensed under Apache-2.0. Credits: Syed Asad Ali, working with a team of AI agents (GPT-6 Astra Pro, Gemini 4 Argon, Fable 5.2, Mythos 5.2 and Opus 5.5), with Claude Science supporting the research.",
+  "label": "[measured] exact official equations on the new copy basis. Resource product model pending official verification.",
+  "metrics": {
+    "lambda_eff": 46.94128125065797,
+    "error_1": 0.01999998800000001,
+    "error_2": 0.019999987999999996,
+    "E_gap": 3.914898003000417,
+    "Lambda": 283.3803473457996,
+    "gap_in_domain": true
+  },
+  "physical_caps": true,
+  "T": 14718,
+  "Q": 427,
+  "score_at_measured_TQ": 295006518.9699476,
+  "candidate_sha": "07f81f5f31341785821c773483e7bbeb7b7b087512dd65dc8c38589285373dbf",
+  "source_npz_sha": "7288de92c44bb683abe80e5c78f0d86566dcd815231831ea58dec8033f15edf7"
+}

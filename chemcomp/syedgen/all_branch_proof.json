@@ -1,0 +1,283 @@
+{
+  "copyright": "Copyright 2026 Syed Asad Ali. Licensed under Apache-2.0. Credits: Syed Asad Ali, working with a team of AI agents (GPT-6 Astra Pro, Gemini 4 Argon, Fable 5.2, Mythos 5.2 and Opus 5.5), with Claude Science supporting the research.",
+  "status": "PASS",
+  "assumption": "Previous-batch ruling: each loader is required on its two legal endpoints.",
+  "method": "Exact Boolean truth tables and independent symbolic HMR phase coefficients.",
+  "circuits": 15,
+  "directions_per_circuit": 2,
+  "addresses": 1220,
+  "all_HMR_outcomes": true,
+  "angles_toffoli_per_pass": 4028,
+  "checks": [
+    {
+      "loader": 0,
+      "direction": "previous_to_current",
+      "addresses": 1220,
+      "independent_HMR_variables": 79,
+      "all_phase_coefficients_zero": true,
+      "toffoli_count": 291,
+      "source_sha256": "88f6bcfadc4420ecb5104bedf18f26b847082a1f4d436ea223aa00595393068f"
+    },
+    {
+      "loader": 0,
+      "direction": "current_to_previous",
+      "addresses": 1220,
+      "independent_HMR_variables": 79,
+      "all_phase_coefficients_zero": true,
+      "toffoli_count": 291,
+      "source_sha256": "88f6bcfadc4420ecb5104bedf18f26b847082a1f4d436ea223aa00595393068f"
+    },
+    {
+      "loader": 1,
+      "direction": "previous_to_current",
+      "addresses": 1220,
+      "independent_HMR_variables": 74,
+      "all_phase_coefficients_zero": true,
+      "toffoli_count": 286,
+      "source_sha256": "673cf4914112a970c15835eaaccb70e77b0a3d553e6df113fc2e8cf3d0971bfa"
+    },
+    {
+      "loader": 1,
+      "direction": "current_to_previous",
+      "addresses": 1220,
+      "independent_HMR_variables": 74,
+      "all_phase_coefficients_zero": true,
+      "toffoli_count": 286,
+      "source_sha256": "673cf4914112a970c15835eaaccb70e77b0a3d553e6df113fc2e8cf3d0971bfa"
+    },
+    {
+      "loader": 2,
+      "direction": "previous_to_current",
+      "addresses": 1220,
+      "independent_HMR_variables": 74,
+      "all_phase_coefficients_zero": true,
+      "toffoli_count": 286,
+      "source_sha256": "7040aab53094093d52318b57780d2050687ac5d44066f728327c5565e9f85582"
+    },
+    {
+      "loader": 2,
+      "direction": "current_to_previous",
+      "addresses": 1220,
+      "independent_HMR_variables": 74,
+      "all_phase_coefficients_zero": true,
+      "toffoli_count": 286,
+      "source_sha256": "7040aab53094093d52318b57780d2050687ac5d44066f728327c5565e9f85582"
+    },
+    {
+      "loader": 3,
+      "direction": "previous_to_current",
+      "addresses": 1220,
+      "independent_HMR_variables": 74,
+      "all_phase_coefficients_zero": true,
+      "toffoli_count": 286,
+      "source_sha256": "6426b8158e35aa0ad75ca9aa40af9f9e3d115ea2e1d89e1620a384be09a41dc4"
+    },
+    {
+      "loader": 3,
+      "direction": "current_to_previous",
+      "addresses": 1220,
+      "independent_HMR_variables": 74,
+      "all_phase_coefficients_zero": true,
+      "toffoli_count": 286,
+      "source_sha256": "6426b8158e35aa0ad75ca9aa40af9f9e3d115ea2e1d89e1620a384be09a41dc4"
+    },
+    {
+      "loader": 4,
+      "direction": "previous_to_current",
+      "addresses": 1220,
+      "independent_HMR_variables": 74,
+      "all_phase_coefficients_zero": true,
+      "toffoli_count": 263,
+      "source_sha256": "d0ee84036564d4a8f3fb2aa1f6f4098f5bc031817237b3f90773ce3d511f12c9"
+    },
+    {
+      "loader": 4,
+      "direction": "current_to_previous",
+      "addresses": 1220,
+      "independent_HMR_variables": 74,
+      "all_phase_coefficients_zero": true,
+      "toffoli_count": 263,
+      "source_sha256": "d0ee84036564d4a8f3fb2aa1f6f4098f5bc031817237b3f90773ce3d511f12c9"
+    },
+    {
+      "loader": 5,
+      "direction": "previous_to_current",
+      "addresses": 1220,
+      "independent_HMR_variables": 74,
+      "all_phase_coefficients_zero": true,
+      "toffoli_count": 263,
+      "source_sha256": "d44c3ef9dc1818c1ebb8987c90e11a7621d54328f8f4b84d2c2e8e89e3d2af62"
+    },
+    {
+      "loader": 5,
+      "direction": "current_to_previous",
+      "addresses": 1220,
+      "independent_HMR_variables": 74,
+      "all_phase_coefficients_zero": true,
+      "toffoli_count": 263,
+      "source_sha256": "d44c3ef9dc1818c1ebb8987c90e11a7621d54328f8f4b84d2c2e8e89e3d2af62"
+    },
+    {
+      "loader": 6,
+      "direction": "previous_to_current",
+      "addresses": 1220,
+      "independent_HMR_variables": 74,
+      "all_phase_coefficients_zero": true,
+      "toffoli_count": 263,
+      "source_sha256": "f02665ddf99aee24ca49f32dd82808f4ea7784e5d64191799df7cba3e4129139"
+    },
+    {
+      "loader": 6,
+      "direction": "current_to_previous",
+      "addresses": 1220,
+      "independent_HMR_variables": 74,
+      "all_phase_coefficients_zero": true,
+      "toffoli_count": 263,
+      "source_sha256": "f02665ddf99aee24ca49f32dd82808f4ea7784e5d64191799df7cba3e4129139"
+    },
+    {
+      "loader": 7,
+      "direction": "previous_to_current",
+      "addresses": 1220,
+      "independent_HMR_variables": 74,
+      "all_phase_coefficients_zero": true,
+      "toffoli_count": 263,
+      "source_sha256": "09f709d9c419cb3fcb1fc3fa995f88cb075a18edd90e778b0032179ef9b1a7f4"
+    },
+    {
+      "loader": 7,
+      "direction": "current_to_previous",
+      "addresses": 1220,
+      "independent_HMR_variables": 74,
+      "all_phase_coefficients_zero": true,
+      "toffoli_count": 263,
+      "source_sha256": "09f709d9c419cb3fcb1fc3fa995f88cb075a18edd90e778b0032179ef9b1a7f4"
+    },
+    {
+      "loader": 8,
+      "direction": "previous_to_current",
+      "addresses": 1220,
+      "independent_HMR_variables": 74,
+      "all_phase_coefficients_zero": true,
+      "toffoli_count": 261,
+      "source_sha256": "76c6a0a033fa77bc2acb4283605e36ead9e55ae79e7f3bb585d518b7cc9b7967"
+    },
+    {
+      "loader": 8,
+      "direction": "current_to_previous",
+      "addresses": 1220,
+      "independent_HMR_variables": 74,
+      "all_phase_coefficients_zero": true,
+      "toffoli_count": 261,
+      "source_sha256": "76c6a0a033fa77bc2acb4283605e36ead9e55ae79e7f3bb585d518b7cc9b7967"
+    },
+    {
+      "loader": 9,
+      "direction": "previous_to_current",
+      "addresses": 1220,
+      "independent_HMR_variables": 74,
+      "all_phase_coefficients_zero": true,
+      "toffoli_count": 263,
+      "source_sha256": "2ce3b7fc42b3b430628fd10f7214cffdb6254c777e14ed58e3a638ee05945f8f"
+    },
+    {
+      "loader": 9,
+      "direction": "current_to_previous",
+      "addresses": 1220,
+      "independent_HMR_variables": 74,
+      "all_phase_coefficients_zero": true,
+      "toffoli_count": 263,
+      "source_sha256": "2ce3b7fc42b3b430628fd10f7214cffdb6254c777e14ed58e3a638ee05945f8f"
+    },
+    {
+      "loader": 10,
+      "direction": "previous_to_current",
+      "addresses": 1220,
+      "independent_HMR_variables": 74,
+      "all_phase_coefficients_zero": true,
+      "toffoli_count": 261,
+      "source_sha256": "39346eded748a18b72f77d8f5710d6ba9a862120b29166369fae522e196d7e77"
+    },
+    {
+      "loader": 10,
+      "direction": "current_to_previous",
+      "addresses": 1220,
+      "independent_HMR_variables": 74,
+      "all_phase_coefficients_zero": true,
+      "toffoli_count": 261,
+      "source_sha256": "39346eded748a18b72f77d8f5710d6ba9a862120b29166369fae522e196d7e77"
+    },
+    {
+      "loader": 11,
+      "direction": "previous_to_current",
+      "addresses": 1220,
+      "independent_HMR_variables": 74,
+      "all_phase_coefficients_zero": true,
+      "toffoli_count": 263,
+      "source_sha256": "9f2b993e48991252cd9c39d8a8adca5c8d2b274ce02fa202abe68e45a1ddd66f"
+    },
+    {
+      "loader": 11,
+      "direction": "current_to_previous",
+      "addresses": 1220,
+      "independent_HMR_variables": 74,
+      "all_phase_coefficients_zero": true,
+      "toffoli_count": 263,
+      "source_sha256": "9f2b993e48991252cd9c39d8a8adca5c8d2b274ce02fa202abe68e45a1ddd66f"
+    },
+    {
+      "loader": 12,
+      "direction": "previous_to_current",
+      "addresses": 1220,
+      "independent_HMR_variables": 74,
+      "all_phase_coefficients_zero": true,
+      "toffoli_count": 259,
+      "source_sha256": "f03b0d6217e3b19b67b0b2fd1757f743590716d0c9aded5257e9bac78aa9c2e5"
+    },
+    {
+      "loader": 12,
+      "direction": "current_to_previous",
+      "addresses": 1220,
+      "independent_HMR_variables": 74,
+      "all_phase_coefficients_zero": true,
+      "toffoli_count": 259,
+      "source_sha256": "f03b0d6217e3b19b67b0b2fd1757f743590716d0c9aded5257e9bac78aa9c2e5"
+    },
+    {
+      "loader": 13,
+      "direction": "previous_to_current",
+      "addresses": 1220,
+      "independent_HMR_variables": 74,
+      "all_phase_coefficients_zero": true,
+      "toffoli_count": 262,
+      "source_sha256": "b1b4cc05cdc20cc1e4db33b88f2ef481419533dde968429dcc6eb345eedef4aa"
+    },
+    {
+      "loader": 13,
+      "direction": "current_to_previous",
+      "addresses": 1220,
+      "independent_HMR_variables": 74,
+      "all_phase_coefficients_zero": true,
+      "toffoli_count": 262,
+      "source_sha256": "b1b4cc05cdc20cc1e4db33b88f2ef481419533dde968429dcc6eb345eedef4aa"
+    },
+    {
+      "loader": 14,
+      "direction": "previous_to_current",
+      "addresses": 1220,
+      "independent_HMR_variables": 74,
+      "all_phase_coefficients_zero": true,
+      "toffoli_count": 258,
+      "source_sha256": "372ea5cdb863e41a277abbf84831d1bb560d1b5c8569ec0f8fc09b68b70d491e"
+    },
+    {
+      "loader": 14,
+      "direction": "current_to_previous",
+      "addresses": 1220,
+      "independent_HMR_variables": 74,
+      "all_phase_coefficients_zero": true,
+      "toffoli_count": 258,
+      "source_sha256": "372ea5cdb863e41a277abbf84831d1bb560d1b5c8569ec0f8fc09b68b70d491e"
+    }
+  ]
+}

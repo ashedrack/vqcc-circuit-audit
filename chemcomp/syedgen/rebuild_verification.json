@@ -1,0 +1,83 @@
+{
+  "copyright": "Copyright 2026 Syed Asad Ali. Licensed under Apache-2.0. Credits: Syed Asad Ali, working with a team of AI agents (GPT-6 Astra Pro, Gemini 4 Argon, Fable 5.2, Mythos 5.2 and Opus 5.5), with Claude Science supporting the research.",
+  "label": "[measured]",
+  "status": "PASS",
+  "clean_directory": true,
+  "binary_and_source_identical": [
+    {
+      "k": 0,
+      "sha256": "ed0e37917eb890d5f85feb0befb13a0ab28ed63e502e55a9255a734a756ae95a",
+      "source_sha256": "88f6bcfadc4420ecb5104bedf18f26b847082a1f4d436ea223aa00595393068f"
+    },
+    {
+      "k": 1,
+      "sha256": "3369961bc4bbbc2adb50589aeeff77f18e5fa6730d54f76cc7374aef1eaab4e0",
+      "source_sha256": "673cf4914112a970c15835eaaccb70e77b0a3d553e6df113fc2e8cf3d0971bfa"
+    },
+    {
+      "k": 2,
+      "sha256": "77e7617795492c3e1134fc6950dc74efc5d6bee4ee7e35d46d65562beef736e9",
+      "source_sha256": "7040aab53094093d52318b57780d2050687ac5d44066f728327c5565e9f85582"
+    },
+    {
+      "k": 3,
+      "sha256": "873dffe724f6cf4ffaa76570702b9f5050685e869d35b3ea994378608b9803c9",
+      "source_sha256": "6426b8158e35aa0ad75ca9aa40af9f9e3d115ea2e1d89e1620a384be09a41dc4"
+    },
+    {
+      "k": 4,
+      "sha256": "bda33d0f62f301e0c07bf54b59525ae35728320de255555fd6ea3f8a97e7d968",
+      "source_sha256": "d0ee84036564d4a8f3fb2aa1f6f4098f5bc031817237b3f90773ce3d511f12c9"
+    },
+    {
+      "k": 5,
+      "sha256": "550fc63afc2f283d5c692ecb673ade6c395e244266a68ef9002eb883589d2a2d",
+      "source_sha256": "d44c3ef9dc1818c1ebb8987c90e11a7621d54328f8f4b84d2c2e8e89e3d2af62"
+    },
+    {
+      "k": 6,
+      "sha256": "cf18f63d18f523be9b328375623c378713f1ab82fb07b0ecb08d00d36e63178d",
+      "source_sha256": "f02665ddf99aee24ca49f32dd82808f4ea7784e5d64191799df7cba3e4129139"
+    },
+    {
+      "k": 7,
+      "sha256": "e10ae07b2bb844b4f013e1b756045233be9b7c6db765d1d7aa453bc61ba3a558",
+      "source_sha256": "09f709d9c419cb3fcb1fc3fa995f88cb075a18edd90e778b0032179ef9b1a7f4"
+    },
+    {
+      "k": 8,
+      "sha256": "2d461781aa715d34e9c74fb45be5a5efd84e40e073e884cc12b3f33fa273ba8e",
+      "source_sha256": "76c6a0a033fa77bc2acb4283605e36ead9e55ae79e7f3bb585d518b7cc9b7967"
+    },
+    {
+      "k": 9,
+      "sha256": "7605223c9c66f36d0458b2a8f8a543956ac9298e4840f381c8dace50ebace93c",
+      "source_sha256": "2ce3b7fc42b3b430628fd10f7214cffdb6254c777e14ed58e3a638ee05945f8f"
+    },
+    {
+      "k": 10,
+      "sha256": "cad76ad08b8ed31902b39b0e7a3dca0eb97913199f1b5e99cbc1b3789c20f6b1",
+      "source_sha256": "39346eded748a18b72f77d8f5710d6ba9a862120b29166369fae522e196d7e77"
+    },
+    {
+      "k": 11,
+      "sha256": "f86245868393ff372d2d6234c99f93d0bf8731d847dfcab37c705d8ab430834f",
+      "source_sha256": "9f2b993e48991252cd9c39d8a8adca5c8d2b274ce02fa202abe68e45a1ddd66f"
+    },
+    {
+      "k": 12,
+      "sha256": "9d7e45e900d769bd9e12b9e21bcdd7fac1792df6e9084d7290b7bb35dda4abe0",
+      "source_sha256": "f03b0d6217e3b19b67b0b2fd1757f743590716d0c9aded5257e9bac78aa9c2e5"
+    },
+    {
+      "k": 13,
+      "sha256": "5e078606d3c35f39560bfe7b5bee0622b268b40402ce37c7d9787d1d2428ec7a",
+      "source_sha256": "b1b4cc05cdc20cc1e4db33b88f2ef481419533dde968429dcc6eb345eedef4aa"
+    },
+    {
+      "k": 14,
+      "sha256": "5b9ad036220c6248288929ac63d7cb762a584419729a1e67fa2e9a80e4ca18f0",
+      "source_sha256": "372ea5cdb863e41a277abbf84831d1bb560d1b5c8569ec0f8fc09b68b70d491e"
+    }
+  ]
+}

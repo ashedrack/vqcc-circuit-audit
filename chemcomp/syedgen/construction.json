@@ -1,0 +1,48 @@
+{
+  "copyright": "Copyright 2026 Syed Asad Ali. Licensed under Apache-2.0. Credits: Syed Asad Ali, working with a team of AI agents (GPT-6 Astra Pro, Gemini 4 Argon, Fable 5.2, Mythos 5.2 and Opus 5.5), with Claude Science supporting the research.",
+  "label": "[measured] frozen source identities and verified local physical measurements",
+  "tag": "one14n1i0h11t7fa3056",
+  "point": "gauge1",
+  "physical": {
+    "copyright": "Copyright 2026 Syed Asad Ali. Licensed under Apache-2.0. Credits: Syed Asad Ali, working with a team of AI agents (GPT-6 Astra Pro, Gemini 4 Argon, Fable 5.2, Mythos 5.2 and Opus 5.5), with Claude Science supporting the research.",
+    "label": "[measured] exact official equations on the new copy basis. Resource product model pending official verification.",
+    "metrics": {
+      "lambda_eff": 46.94128125065797,
+      "error_1": 0.01999998800000001,
+      "error_2": 0.019999987999999996,
+      "E_gap": 3.914898003000417,
+      "Lambda": 283.3803473457996,
+      "gap_in_domain": true
+    },
+    "physical_caps": true,
+    "T": 14718,
+    "Q": 427,
+    "score_at_measured_TQ": 295006518.9699476,
+    "candidate_sha": "07f81f5f31341785821c773483e7bbeb7b7b087512dd65dc8c38589285373dbf",
+    "source_npz_sha": "7288de92c44bb683abe80e5c78f0d86566dcd815231831ea58dec8033f15edf7"
+  },
+  "plan_sources": {
+    "0": "research/chem_codes_20261113/codes_b3/package38/plans/angle_k_0.json",
+    "1": "research/chem_codes_20261113/codes_b3/package38/plans/angle_k_1.json",
+    "2": "research/chem_codes_20261113/codes_b3/package38/plans/angle_k_2.json",
+    "3": "research/chem_codes_20261113/codes_b3/package38/plans/angle_k_3.json",
+    "4": "research/chem_codes_20261113/codes_b3/package38/plans/angle_k_4.json",
+    "5": "research/chem_codes_20261113/codes_b3/package38/plans/angle_k_5.json",
+    "6": "research/chem_codes_20261113/codes_b3/package38/plans/angle_k_6.json",
+    "7": "research/chem_codes_20261113/codes_b3/package38/plans/angle_k_7.json",
+    "8": "research/chem_codes_20261113/codes_b3/package38/plans/angle_k_8.json",
+    "9": "research/chem_codes_20261113/codes_b3/package38/plans/angle_k_9.json",
+    "10": "research/chem_codes_20261113/codes_b3/package38/plans/angle_k_10.json",
+    "11": "research/chem_codes_20261113/codes_b3/package38/plans/angle_k_11.json",
+    "12": "research/chem_codes_20261113/codes_b3/package38/plans/angle_k_12.json",
+    "13": "research/chem_codes_20261113/codes_b3/package38/plans/angle_k_13.json",
+    "14": "research/CODEX_TAKEOVER_20261118/pro3_chem_arch/product_rows/compiled/one14n1i0h11t7fa3056/canonical/angle_k_14.json"
+  },
+  "compiler_source": "research/codex_chem_pkg40_20261118/safe_arm/package40",
+  "law_components": [
+    {
+      "tag": "one14n1i0h11t7fa3056",
+      "k": 14
+    }
+  ]
+}

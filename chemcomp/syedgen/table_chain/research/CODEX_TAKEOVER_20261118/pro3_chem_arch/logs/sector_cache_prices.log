@@ -1,0 +1,6 @@
+Copyright 2026 Syed Asad Ali. Licensed under Apache-2.0. Credits: Syed Asad Ali, working with a team of AI agents (GPT-6 Astra Pro, Gemini 4 Argon, Fable 5.2, Mythos 5.2 and Opus 5.5), with Claude Science supporting the research.
+{"label": "[modelled] limits and estimate", "cap_mib": 800, "estimate_mib": 250, "timeout_s": 50.0, "RLIMIT_AS": "current limit exceeds maximum limit", "argv": ["arch", "-arm64", "/Users/asad.ali/Quantum-Kaggle/.venv/bin/python", "product_rows/cache_price.py"]}
+[modelled] {'total_saved': 1, 'copies': 44, 'L': 4028, 'T': 14718, 'Q': 427, 'paid_high': 68, 'bank_BE': 46.94673525034108, 'public_BE': 46.88247222490073, 'price_at_floor': 294031897.5132}
+[modelled] {'total_saved': 2, 'copies': 44, 'L': 4027, 'T': 14716, 'Q': 427, 'paid_high': 68, 'bank_BE': 46.95311561664311, 'public_BE': 46.88884385744013, 'price_at_floor': 293991942.0984}
+[modelled] {'total_saved': 11, 'copies': 44, 'L': 4018, 'T': 14698, 'Q': 427, 'paid_high': 68, 'bank_BE': 47.010617050926655, 'public_BE': 46.94626658090141, 'price_at_floor': 293632343.3652}
+{"label": "[measured]", "status": 0, "seconds": 0.34900733397807926, "peak_mib": 70.609375, "stop": null}

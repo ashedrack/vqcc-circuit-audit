@@ -1,0 +1,7 @@
+Copyright 2026 Syed Asad Ali. Licensed under Apache-2.0. Credits: Syed Asad Ali, working with a team of AI agents (GPT-6 Astra Pro, Gemini 4 Argon, Fable 5.2, Mythos 5.2 and Opus 5.5), with Claude Science supporting the research.
+{"label": "[modelled] limits and estimate", "cap_mib": 2450, "estimate_mib": 1250, "timeout_s": 155.0, "RLIMIT_AS": "current limit exceeds maximum limit", "argv": ["arch", "-arm64", "/Users/asad.ali/Quantum-Kaggle/.venv/bin/python", "product_rows/fixed_one.py", "one14n1i0h11t7fa3056"]}
+[measured] physical entry {'lambda_eff': 46.94000128100004, 'error_1': 0.019962050100299923, 'error_2': 0.02000129993339884, 'E_gap': 3.9148391417802486, 'Lambda': 283.36920182592297, 'gap_in_domain': True}
+[measured] no quartic crossing sparse floorray
+[measured] full floorray ray 0.012499961998614917 direct endpoint {'lambda_eff': 46.945002085788694, 'error_1': 0.019962050100301783, 'error_2': 0.019999934999999965, 'E_gap': 3.914898054998048, 'Lambda': 283.42495978695916, 'gap_in_domain': True}
+[measured] joint endpoint {'lambda_eff': 46.945002085788694, 'error_1': 0.019962050100301783, 'error_2': 0.019999934999999965, 'E_gap': 3.914898054998048, 'Lambda': 283.42495978695916, 'gap_in_domain': True} [modelled] cost 295029902.8783184 bank BE 46.94673525034108
+{"label": "[measured]", "status": 0, "seconds": 5.039320708019659, "peak_mib": 1392.828125, "stop": null}

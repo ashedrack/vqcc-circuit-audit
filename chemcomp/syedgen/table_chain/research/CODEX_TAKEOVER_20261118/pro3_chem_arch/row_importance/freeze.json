@@ -1,0 +1,138 @@
+{
+  "copyright": "Copyright 2026 Syed Asad Ali. Licensed under Apache-2.0. Credits: Syed Asad Ali, working with a team of AI agents (GPT-6 Astra Pro, Gemini 4 Argon, Fable 5.2, Mythos 5.2 and Opus 5.5), with Claude Science supporting the research.",
+  "label": "[measured] grids, source hashes and selected counts. [modelled] cost thresholds",
+  "sources": {
+    "/Users/asad.ali/Quantum-Kaggle/research/chem_codes_20261113/codes_b3/package38/submission.npz": "ead5e12ace0d7f7b236128f15cd5bcacf35439ca4fc2a58e2253758e865ee45e",
+    "/Users/asad.ali/Quantum-Kaggle/research/codex_chem_pkg40_20261118/safe_arm/a0_floor_weights.npz": "55bb6544cd05650ebb82dd9904a741a980a1df6991340b2114a0dc5453927309",
+    "/Users/asad.ali/Quantum-Kaggle/research/codex_chem_pkg40_20261118/safe_arm/a2_offset_pos.npz": "b00a3913275d0a93a2d8e708c4aefce80bde8e7b9d311386e7c33fece679ef01",
+    "/Users/asad.ali/Quantum-Kaggle/research/chem_brot7_20261112/agents/shape/fit/M8x127x44_8000its_19.93mHa.npz": "b75ef847d5776c3159154d3a6dc3d72951f4810156f15b0b64dfe2137650d859"
+  },
+  "designs": {
+    "control": {
+      "sha256": "a88ca995a04fb8859ddba41d15743e6db02baf9c2aefeee020e3a16dd99ec60c",
+      "selected_rows": 0
+    },
+    "affine25": {
+      "sha256": "65622542e663d4be220040ed8faa567350375aa1c611bb1ba31487808ab884a2",
+      "selected_rows": 288,
+      "cells_changed": 109,
+      "curvature_fraction": 0.014961114149210062
+    },
+    "low225": {
+      "sha256": "38a9542f8d9d23883d498048576e9089db25af5be396c647f2119dcc4c4ff81f",
+      "selected_rows": 288,
+      "cells_changed": 16143,
+      "curvature_fraction": 0.014961114149210062
+    },
+    "low325": {
+      "sha256": "fb3d4f8d7ec7b7cd085a1d3a7d632d92825c8f1021c0c44495eb49e6d1bb1f97",
+      "selected_rows": 288,
+      "cells_changed": 18676,
+      "curvature_fraction": 0.014961114149210062
+    },
+    "affine50": {
+      "sha256": "ba6b35be152ba817853d454fce15d6b7ae3248686d9dba968b5ef7714be1fc14",
+      "selected_rows": 576,
+      "cells_changed": 1060,
+      "curvature_fraction": 0.06910000588925884
+    },
+    "low250": {
+      "sha256": "40bdfa062d9441ba3592c12fbdf5cdd32a73165a4e78839be818bbc76b48f9d1",
+      "selected_rows": 576,
+      "cells_changed": 32076,
+      "curvature_fraction": 0.06910000588925884
+    },
+    "low350": {
+      "sha256": "2a98f203bea94c9ac2f82bf91f1434d56052dc6b7e9b4787bc5d12e5bb431935",
+      "selected_rows": 576,
+      "cells_changed": 37083,
+      "curvature_fraction": 0.06910000588925884
+    },
+    "affine75": {
+      "sha256": "641bd124fc156528e39d8ea14c154edb355c48c49de1220f2603a88c6118707b",
+      "selected_rows": 856,
+      "cells_changed": 2246,
+      "curvature_fraction": 0.19614835051262533
+    },
+    "low275": {
+      "sha256": "7be7040d0104a8f2c3e1f0f337e54fab67f9ab00e02c6fbf88a9b960989a0d7c",
+      "selected_rows": 856,
+      "cells_changed": 47363,
+      "curvature_fraction": 0.19614835051262533
+    },
+    "low375": {
+      "sha256": "4dc9baed7446b883d3c524cc16ef50ad23e353313ec342e2dd671485f4e2eb1c",
+      "selected_rows": 856,
+      "cells_changed": 54858,
+      "curvature_fraction": 0.19614835051262533
+    },
+    "seven_control": {
+      "sha256": "bc981c4115862821628e246f1560dc3ace9fb239d767960af69bd357a37bc86a",
+      "selected_rows": 120
+    },
+    "partners120": {
+      "sha256": "39c95322d5163096ca185ff1f3094fbd0a378938e4c0d8b3f00c3754e85cbf2d",
+      "selected_rows": 120
+    }
+  },
+  "price": {
+    "eight_max_L_public_at_46.9404": 4018,
+    "eight_max_L_own_at_46.9404": 4028,
+    "B_break_even_public": 53.81091479326121,
+    "B_break_even_own": 53.8846748153381,
+    "B_cost_lower_at_rounded_lambda_floor": 256173720.9144,
+    "B_error_variance_budget_if_continuous_15": 174.99960000010003,
+    "B_error_variance_budget_if_continuous_16_6": 124.43960000009997
+  },
+  "sample": [
+    17,
+    78,
+    139,
+    200,
+    261,
+    322,
+    383,
+    444,
+    505,
+    566,
+    627,
+    688,
+    749,
+    810,
+    871,
+    932,
+    993,
+    1054,
+    1115,
+    1176,
+    1237,
+    1298,
+    1359,
+    1420,
+    1481,
+    1542,
+    1603,
+    1664,
+    1725,
+    1786,
+    1847,
+    1908,
+    1969,
+    2030,
+    2091,
+    2152,
+    2213,
+    2274,
+    2335,
+    2396,
+    2457,
+    2518,
+    2579,
+    2640,
+    2701,
+    2762,
+    2823,
+    2884
+  ],
+  "edges_sha": "ee24f14ac7b9384a5a5b2b3d77d7c069e25615d13d6678b252bfdfe5ead27dd6"
+}

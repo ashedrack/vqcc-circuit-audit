@@ -1,0 +1,13 @@
+Copyright 2026 Syed Asad Ali. Licensed under Apache-2.0. Credits: Syed Asad Ali, working with a team of AI agents (GPT-6 Astra Pro, Gemini 4 Argon, Fable 5.2, Mythos 5.2 and Opus 5.5), with Claude Science supporting the research.
+{"label": "[modelled] limits and estimate", "cap_mib": 2500, "estimate_mib": 1400, "timeout_s": 295.0, "RLIMIT_AS": "current limit exceeds maximum limit", "argv": ["arch", "-arm64", "/Users/asad.ali/Quantum-Kaggle/.venv/bin/python", "product_rows/unit_train.py", "14", "--trials", "5", "--keep", "8"]}
+[measured] best exact unit14p1l34s1n11 5 3 12.212531846407096 {'e1sq': 404.8842668333173, 'e2sq': 400.3751944640815, 'gap': 3.91486890296585, 'lambda_eff': 46.94018094413355}
+[measured] best exact unit14p1l34s1n11 5 3 9.2038920751118 {'e1sq': 402.9080571352959, 'e2sq': 400.3192611842911, 'gap': 3.9150624542867263, 'lambda_eff': 46.94134936368574}
+[measured] best exact unit14p1l34s1n11 5 3 9.203878966172972 {'e1sq': 400.65214560839445, 'e2sq': 400.4240311312451, 'gap': 3.915141257027585, 'lambda_eff': 46.941825067465814}
+[measured] best exact unit14p1l34s1n16 8 3 5.214497916986667 {'e1sq': 400.29447483616946, 'e2sq': 400.2411132331368, 'gap': 3.9148224804085885, 'lambda_eff': 46.939900698887236}
+[measured] best exact unit14p1l34s1n3 11 3 3.590738576543373 {'e1sq': 400.97829878026874, 'e2sq': 400.13155463069216, 'gap': 3.9149556134742625, 'lambda_eff': 46.94070439667257}
+[measured] best exact unit14p1l34s1n16 8 5 2.361203529533052 {'e1sq': 399.67505979886, 'e2sq': 400.1169016373324, 'gap': 3.914918184109638, 'lambda_eff': 46.94047844441001}
+[measured] best exact unit14p1l34s1n3 11 5 1.7442196156844865 {'e1sq': 400.77984644739075, 'e2sq': 400.0495401164652, 'gap': 3.9150003922592305, 'lambda_eff': 46.94097471426581}
+[measured] best exact unit14p1l34s1n3 11 5 1.3613456650570424 {'e1sq': 400.31043371564795, 'e2sq': 400.05242420822464, 'gap': 3.9150405094835605, 'lambda_eff': 46.941216889973845}
+[measured] best exact unit14p1l34s1n3 11 7 1.0381678915718484 {'e1sq': 398.48344420688665, 'e2sq': 400.0519990257817, 'gap': 3.9148391417792254, 'lambda_eff': 46.94000128099396}
+[measured] tested 198 retained [('one14n1i0h11t7fa3056', 398.48344, 400.052), ('one14n1i1h11t7fbb751', 399.37798, 400.05334), ('one14n1i2h11t7f07377', 399.82129, 400.0569), ('one14n1i3h11t7f07377', 400.91599, 400.02361), ('one14n1i4h11t5fa3056', 400.31043, 400.05242), ('one14n1i5h11t7fa3056', 400.96091, 400.02942), ('one14n1i6h11t5f07377', 400.26295, 400.06913), ('one14n1i7h11t5fa3056', 400.77985, 400.04954)]
+{"label": "[measured]", "status": 0, "seconds": 20.45383416605182, "peak_mib": 1284.1875, "stop": null}

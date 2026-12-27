@@ -1,0 +1,339 @@
+{
+  "copyright": "Copyright 2026 Syed Asad Ali. Licensed under Apache-2.0. Credits: Syed Asad Ali, working with a team of AI agents (GPT-6 Astra Pro, Gemini 4 Argon, Fable 5.2, Mythos 5.2 and Opus 5.5), with Claude Science supporting the research.",
+  "label": "[modelled] known 68-AND high space, 6 low ANDs, one Toffoli per matched product, at the quoted original heuristic. Acceptance requires independent exact high operands, combined polarization correction, explicit width <=128 and physical caps.",
+  "cases": [
+    {
+      "total_saved": 1,
+      "copies": 44,
+      "L": 4028,
+      "T": 14718,
+      "Q": 427,
+      "paid_high": 68,
+      "bank_BE": 46.94673525034108,
+      "public_BE": 46.88247222490073,
+      "price_at_floor": 294031897.5132
+    },
+    {
+      "total_saved": 1,
+      "copies": 45,
+      "L": 4028,
+      "T": 14797,
+      "Q": 427,
+      "paid_high": 68,
+      "bank_BE": 46.69609038416706,
+      "public_BE": 46.6321704538818,
+      "price_at_floor": 295610136.39779997
+    },
+    {
+      "total_saved": 2,
+      "copies": 44,
+      "L": 4027,
+      "T": 14716,
+      "Q": 427,
+      "paid_high": 68,
+      "bank_BE": 46.95311561664311,
+      "public_BE": 46.88884385744013,
+      "price_at_floor": 293991942.0984
+    },
+    {
+      "total_saved": 2,
+      "copies": 45,
+      "L": 4027,
+      "T": 14795,
+      "Q": 427,
+      "paid_high": 68,
+      "bank_BE": 46.70240279922406,
+      "public_BE": 46.63847422819121,
+      "price_at_floor": 295570180.983
+    },
+    {
+      "total_saved": 3,
+      "copies": 44,
+      "L": 4026,
+      "T": 14714,
+      "Q": 427,
+      "paid_high": 68,
+      "bank_BE": 46.95949771744733,
+      "public_BE": 46.89521722210744,
+      "price_at_floor": 293951986.6836
+    },
+    {
+      "total_saved": 3,
+      "copies": 45,
+      "L": 4026,
+      "T": 14793,
+      "Q": 427,
+      "paid_high": 68,
+      "bank_BE": 46.70871692114648,
+      "public_BE": 46.644779707029606,
+      "price_at_floor": 295530225.5682
+    },
+    {
+      "total_saved": 4,
+      "copies": 44,
+      "L": 4025,
+      "T": 14712,
+      "Q": 427,
+      "paid_high": 68,
+      "bank_BE": 46.96588155346112,
+      "public_BE": 46.90159231960909,
+      "price_at_floor": 293912031.26879996
+    },
+    {
+      "total_saved": 4,
+      "copies": 45,
+      "L": 4025,
+      "T": 14791,
+      "Q": 427,
+      "paid_high": 68,
+      "bank_BE": 46.71503275062673,
+      "public_BE": 46.651086891088426,
+      "price_at_floor": 295490270.1534
+    },
+    {
+      "total_saved": 6,
+      "copies": 44,
+      "L": 4023,
+      "T": 14708,
+      "Q": 427,
+      "paid_high": 68,
+      "bank_BE": 46.97865443394887,
+      "public_BE": 46.91434771594295,
+      "price_at_floor": 293832120.4392
+    },
+    {
+      "total_saved": 6,
+      "copies": 45,
+      "L": 4023,
+      "T": 14787,
+      "Q": 427,
+      "paid_high": 68,
+      "bank_BE": 46.72766953503212,
+      "public_BE": 46.663706377635016,
+      "price_at_floor": 295410359.32379997
+    },
+    {
+      "total_saved": 8,
+      "copies": 44,
+      "L": 4021,
+      "T": 14704,
+      "Q": 427,
+      "paid_high": 68,
+      "bank_BE": 46.99143426377312,
+      "public_BE": 46.927110052100716,
+      "price_at_floor": 293752209.6096
+    },
+    {
+      "total_saved": 8,
+      "copies": 45,
+      "L": 4021,
+      "T": 14783,
+      "Q": 427,
+      "paid_high": 68,
+      "bank_BE": 46.740313157986876,
+      "public_BE": 46.676332693370014,
+      "price_at_floor": 295330448.4942
+    },
+    {
+      "total_saved": 10,
+      "copies": 44,
+      "L": 4019,
+      "T": 14700,
+      "Q": 427,
+      "paid_high": 68,
+      "bank_BE": 47.0042210486068,
+      "public_BE": 46.93987933374755,
+      "price_at_floor": 293672298.78
+    },
+    {
+      "total_saved": 10,
+      "copies": 45,
+      "L": 4019,
+      "T": 14779,
+      "Q": 427,
+      "paid_high": 68,
+      "bank_BE": 46.75296362504364,
+      "public_BE": 46.68896584383848,
+      "price_at_floor": 295250537.6646
+    },
+    {
+      "total_saved": 11,
+      "copies": 44,
+      "L": 4018,
+      "T": 14698,
+      "Q": 427,
+      "paid_high": 68,
+      "bank_BE": 47.010617050926655,
+      "public_BE": 46.94626658090141,
+      "price_at_floor": 293632343.3652
+    },
+    {
+      "total_saved": 11,
+      "copies": 45,
+      "L": 4018,
+      "T": 14777,
+      "Q": 427,
+      "paid_high": 68,
+      "bank_BE": 46.75929142684713,
+      "public_BE": 46.69528498383224,
+      "price_at_floor": 295210582.24979997
+    },
+    {
+      "total_saved": 12,
+      "copies": 44,
+      "L": 4017,
+      "T": 14696,
+      "Q": 427,
+      "paid_high": 68,
+      "bank_BE": 47.01701479412901,
+      "public_BE": 46.952655566554775,
+      "price_at_floor": 293592387.9504
+    },
+    {
+      "total_saved": 12,
+      "copies": 45,
+      "L": 4017,
+      "T": 14775,
+      "Q": 427,
+      "paid_high": 68,
+      "bank_BE": 46.76562094176108,
+      "public_BE": 46.70160583459147,
+      "price_at_floor": 295170626.835
+    },
+    {
+      "total_saved": 14,
+      "copies": 44,
+      "L": 4015,
+      "T": 14692,
+      "Q": 427,
+      "paid_high": 68,
+      "bank_BE": 47.029815506025045,
+      "public_BE": 46.9654387561999,
+      "price_at_floor": 293512477.1208
+    },
+    {
+      "total_saved": 14,
+      "copies": 45,
+      "L": 4015,
+      "T": 14771,
+      "Q": 427,
+      "paid_high": 68,
+      "bank_BE": 46.77828511370387,
+      "public_BE": 46.71425267118604,
+      "price_at_floor": 295090716.0054
+    },
+    {
+      "total_saved": 22,
+      "copies": 44,
+      "L": 4007,
+      "T": 14676,
+      "Q": 427,
+      "paid_high": 68,
+      "bank_BE": 47.0810881312701,
+      "public_BE": 47.0166411969262,
+      "price_at_floor": 293192833.8024
+    },
+    {
+      "total_saved": 22,
+      "copies": 45,
+      "L": 4007,
+      "T": 14755,
+      "Q": 427,
+      "paid_high": 68,
+      "bank_BE": 46.82901046523348,
+      "public_BE": 46.76490858733236,
+      "price_at_floor": 294771072.687
+    },
+    {
+      "total_saved": 30,
+      "copies": 44,
+      "L": 3999,
+      "T": 14660,
+      "Q": 427,
+      "paid_high": 68,
+      "bank_BE": 47.13247267493315,
+      "public_BE": 47.06795540287101,
+      "price_at_floor": 292873190.48399997
+    },
+    {
+      "total_saved": 30,
+      "copies": 45,
+      "L": 3999,
+      "T": 14739,
+      "Q": 427,
+      "paid_high": 68,
+      "bank_BE": 46.879845947114454,
+      "public_BE": 46.815674483078155,
+      "price_at_floor": 294451429.3686
+    },
+    {
+      "total_saved": 45,
+      "copies": 44,
+      "L": 3984,
+      "T": 14630,
+      "Q": 427,
+      "paid_high": 68,
+      "bank_BE": 47.22912162778674,
+      "public_BE": 47.16447205783246,
+      "price_at_floor": 292273859.26199996
+    },
+    {
+      "total_saved": 45,
+      "copies": 45,
+      "L": 3984,
+      "T": 14709,
+      "Q": 427,
+      "paid_high": 68,
+      "bank_BE": 46.9754605625481,
+      "public_BE": 46.91115821647215,
+      "price_at_floor": 293852098.1466
+    },
+    {
+      "total_saved": 60,
+      "copies": 44,
+      "L": 3969,
+      "T": 14600,
+      "Q": 427,
+      "paid_high": 68,
+      "bank_BE": 47.326167768117806,
+      "public_BE": 47.261385356581435,
+      "price_at_floor": 291674528.03999996
+    },
+    {
+      "total_saved": 60,
+      "copies": 45,
+      "L": 3969,
+      "T": 14679,
+      "Q": 427,
+      "paid_high": 68,
+      "bank_BE": 47.07146600003542,
+      "public_BE": 47.00703223694318,
+      "price_at_floor": 293252766.9246
+    }
+  ],
+  "commuting_order": {
+    "shape": [
+      8,
+      143,
+      44
+    ],
+    "original_counts": [
+      291,
+      286,
+      286,
+      286,
+      263,
+      263,
+      263,
+      263,
+      261,
+      263,
+      261,
+      263,
+      259,
+      262,
+      259
+    ],
+    "schedule_candidate": "Reuse all old adjacent transitions, including when traversed backwards. Fresh transitions model 185-189 matched pairs plus 69 high and 6 low. Measured table and compiled native plans must validate each new transition."
+  }
+}

@@ -1,0 +1,101 @@
+{
+  "copyright": "Copyright 2026 Syed Asad Ali. Licensed under Apache-2.0. Credits: Syed Asad Ali, working with a team of AI agents (GPT-6 Astra Pro, Gemini 4 Argon, Fable 5.2, Mythos 5.2 and Opus 5.5), with Claude Science supporting the research.",
+  "frozen_sha": "099bf1c4004268f249942d7672dab921af5c637a8f34e626a43a080a03e4b66a",
+  "target_sha": "3bd50c219a7dde0c0f3c4bea28403424e1485afd3e9bff29a2769336964dedb6",
+  "label": "[measured] conditional binary64 certified bounds on this fixed grid, in Ha",
+  "sample": {
+    "lower": 0.0008216971039964547,
+    "raw": 0.0008217006982091347,
+    "allowance": 3.594212679854954e-09,
+    "columns": [
+      17,
+      78,
+      139,
+      200,
+      261,
+      322,
+      383,
+      444,
+      505,
+      566,
+      627,
+      688,
+      749,
+      810,
+      871,
+      932,
+      993,
+      1054,
+      1115,
+      1176,
+      1237,
+      1298,
+      1359,
+      1420,
+      1481,
+      1542,
+      1603,
+      1664,
+      1725,
+      1786,
+      1847,
+      1908,
+      1969,
+      2030,
+      2091,
+      2152,
+      2213,
+      2274,
+      2335,
+      2396,
+      2457,
+      2518,
+      2579,
+      2640,
+      2701,
+      2762,
+      2823,
+      2884
+    ],
+    "orth": 1.488682856993895e-09,
+    "span_perturbation": 2.0884128027775085e-08
+  },
+  "full": {
+    "span": {
+      "error": 0.012973137292476863,
+      "lower": 0.012972862360215977,
+      "upper": 0.01297341222473775,
+      "allowance": 2.749322608844037e-07,
+      "actual_rowspace_perturbation": 1.118640544238449e-08,
+      "conditioning": {
+        "orthogonality_defect": 7.126644568834813e-14,
+        "coordinate_inverse_defect": 5.992256962153081e-15,
+        "reconstruction_defect": 8.603965820999613e-14,
+        "coordinate_product_defect": 8.252590158809953e-14,
+        "incremental_gram_defect": 0.0,
+        "minimum_current_residual_gram_lower": 0.00043208560530033765
+      }
+    },
+    "ranks": {
+      "352": {
+        "error": 0.014718178206269358,
+        "lower": 0.014714988031494102,
+        "upper": 0.014721380598931872,
+        "eigenvalue_radius": 5.033876020908582e-07,
+        "scope": "global dictionary PSD rank relaxation; no per-group rank constraint",
+        "direct_error": 0.014718178206269337
+      },
+      "344": {
+        "error": 0.015117062403208016,
+        "lower": 0.015113631730571234,
+        "upper": 0.015120504999987402,
+        "eigenvalue_radius": 5.033876020908582e-07,
+        "scope": "global dictionary PSD rank relaxation; no per-group rank constraint"
+      }
+    },
+    "full_rows": 1144,
+    "dimension": 2926,
+    "label": "finite numerical evaluation, with conservative binary64 perturbation bounds"
+  },
+  "physical_gate_mHa": 19.99999
+}

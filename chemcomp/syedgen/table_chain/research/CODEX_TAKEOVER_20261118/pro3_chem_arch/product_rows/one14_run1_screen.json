@@ -1,0 +1,103 @@
+{
+  "copyright": "Copyright 2026 Syed Asad Ali. Licensed under Apache-2.0. Credits: Syed Asad Ali, working with a team of AI agents (GPT-6 Astra Pro, Gemini 4 Argon, Fable 5.2, Mythos 5.2 and Opus 5.5), with Claude Science supporting the research.",
+  "label": "[measured] exact joint physics screens at the original weights. No circuit or release claim.",
+  "count": 198,
+  "chosen": [
+    {
+      "tag": "one14n1i0h11t7fa3056",
+      "law": "unit14p1l34s1n3.json",
+      "raw_metrics": {
+        "e1sq": 398.48344420688665,
+        "e2sq": 400.0519990257817,
+        "gap": 3.9148391417792254,
+        "lambda_eff": 46.94000128099396
+      },
+      "objective": 1.0381678915718484,
+      "physically_bank_priced": false
+    },
+    {
+      "tag": "one14n1i1h11t7fbb751",
+      "law": "unit14p1l34s1n5.json",
+      "raw_metrics": {
+        "e1sq": 399.3779766289583,
+        "e2sq": 400.0533363433323,
+        "gap": 3.9149067130210824,
+        "lambda_eff": 46.94040919593717
+      },
+      "objective": 1.0627586521758348,
+      "physically_bank_priced": false
+    },
+    {
+      "tag": "one14n1i2h11t7f07377",
+      "law": "unit14p1l34s1n4.json",
+      "raw_metrics": {
+        "e1sq": 399.82128932295745,
+        "e2sq": 400.05690159874615,
+        "gap": 3.9149347280240363,
+        "lambda_eff": 46.94057831625688
+      },
+      "objective": 1.1526519295117668,
+      "physically_bank_priced": false
+    },
+    {
+      "tag": "one14n1i3h11t7f07377",
+      "law": "unit14p1l34s1n4.json",
+      "raw_metrics": {
+        "e1sq": 400.9159871481787,
+        "e2sq": 400.0236126950999,
+        "gap": 3.914919252090044,
+        "lambda_eff": 46.94048489157096
+      },
+      "objective": 1.3474208659918714,
+      "physically_bank_priced": false
+    },
+    {
+      "tag": "one14n1i4h11t5fa3056",
+      "law": "unit14p1l34s1n3.json",
+      "raw_metrics": {
+        "e1sq": 400.31043371564795,
+        "e2sq": 400.05242420822464,
+        "gap": 3.9150405094835605,
+        "lambda_eff": 46.941216889973845
+      },
+      "objective": 1.3613456650570424,
+      "physically_bank_priced": false
+    },
+    {
+      "tag": "one14n1i5h11t7fa3056",
+      "law": "unit14p1l34s1n3.json",
+      "raw_metrics": {
+        "e1sq": 400.9609147628135,
+        "e2sq": 400.0294212114512,
+        "gap": 3.914884833350243,
+        "lambda_eff": 46.94027711283585
+      },
+      "objective": 1.5157755170409106,
+      "physically_bank_priced": false
+    },
+    {
+      "tag": "one14n1i6h11t5f07377",
+      "law": "unit14p1l34s1n4.json",
+      "raw_metrics": {
+        "e1sq": 400.2629497820682,
+        "e2sq": 400.0691336902178,
+        "gap": 3.9151422597365126,
+        "lambda_eff": 46.94183112042846
+      },
+      "objective": 1.6549106830342044,
+      "physically_bank_priced": false
+    },
+    {
+      "tag": "one14n1i7h11t5fa3056",
+      "law": "unit14p1l34s1n3.json",
+      "raw_metrics": {
+        "e1sq": 400.77984644739075,
+        "e2sq": 400.0495401164652,
+        "gap": 3.9150003922592305,
+        "lambda_eff": 46.94097471426581
+      },
+      "objective": 1.7442196156844865,
+      "physically_bank_priced": false
+    }
+  ]
+}

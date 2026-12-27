@@ -1,0 +1,4 @@
+Copyright 2026 Syed Asad Ali. Licensed under Apache-2.0. Credits: Syed Asad Ali, working with a team of AI agents (GPT-6 Astra Pro, Gemini 4 Argon, Fable 5.2, Mythos 5.2 and Opus 5.5), with Claude Science supporting the research.
+{"label": "[modelled] limits and estimate", "cap_mib": 1500, "estimate_mib": 400, "timeout_s": 210.0, "RLIMIT_AS": "current limit exceeds maximum limit", "argv": ["arch", "-arm64", "/Users/asad.ali/Quantum-Kaggle/.venv/bin/python", "product_rows/compile_cache_sector.py", "one14n1i0h11t7fa3056", "--trials", "35"]}
+[measured] one14n1i0h11t7fa3056 actual 258 125 35baf5750fc8b778043a2c482da82648595e1c78670d0ede0faa8410f5b09ac1 matched products 184 polar EXACT_SECTOR_OUTPUT_BASIS_CLOSURE
+{"label": "[measured]", "status": 0, "seconds": 1.5161750839324668, "peak_mib": 56.265625, "stop": null}

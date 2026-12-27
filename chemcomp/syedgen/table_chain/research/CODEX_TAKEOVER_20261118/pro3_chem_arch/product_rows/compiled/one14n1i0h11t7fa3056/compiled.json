@@ -1,0 +1,31 @@
+{
+  "copyright": "Copyright 2026 Syed Asad Ali. Licensed under Apache-2.0. Credits: Syed Asad Ali, working with a team of AI agents (GPT-6 Astra Pro, Gemini 4 Argon, Fable 5.2, Mythos 5.2 and Opus 5.5), with Claude Science supporting the research.",
+  "label": "[measured] executable binary and exhaustive branch+HMR proofs at the admitted geometry",
+  "k": 14,
+  "toffolis": 258,
+  "width": 125,
+  "binary_sha": "35baf5750fc8b778043a2c482da82648595e1c78670d0ede0faa8410f5b09ac1",
+  "source_sha": "1ffb819e252553db462a75a6a822fe030888cc90d1672dd5340700e55118a4fa",
+  "plan_sha": "d188c0b135903961bf5f5b103b7125240e5eb630d2e3fbb9be4cc4214f07e3a8",
+  "proof": [
+    {
+      "loader": 14,
+      "direction": "previous_to_current",
+      "addresses": 1220,
+      "independent_HMR_variables": 74,
+      "all_phase_coefficients_zero": true,
+      "toffoli_count": 258,
+      "source_sha256": "1ffb819e252553db462a75a6a822fe030888cc90d1672dd5340700e55118a4fa"
+    },
+    {
+      "loader": 14,
+      "direction": "current_to_previous",
+      "addresses": 1220,
+      "independent_HMR_variables": 74,
+      "all_phase_coefficients_zero": true,
+      "toffoli_count": 258,
+      "source_sha256": "1ffb819e252553db462a75a6a822fe030888cc90d1672dd5340700e55118a4fa"
+    }
+  ],
+  "closure": "EXACT_SECTOR_OUTPUT_BASIS_CLOSURE"
+}

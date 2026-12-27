@@ -1,0 +1,101 @@
+{
+  "copyright": "Copyright 2026 Syed Asad Ali. Licensed under Apache-2.0. Credits: Syed Asad Ali, working with a team of AI agents (GPT-6 Astra Pro, Gemini 4 Argon, Fable 5.2, Mythos 5.2 and Opus 5.5), with Claude Science supporting the research.",
+  "loaders": [
+    {
+      "k": 0,
+      "sha256": "ed0e37917eb890d5f85feb0befb13a0ab28ed63e502e55a9255a734a756ae95a",
+      "toffoli_per_call": 291,
+      "qubits": 128
+    },
+    {
+      "k": 1,
+      "sha256": "3369961bc4bbbc2adb50589aeeff77f18e5fa6730d54f76cc7374aef1eaab4e0",
+      "toffoli_per_call": 286,
+      "qubits": 127
+    },
+    {
+      "k": 2,
+      "sha256": "77e7617795492c3e1134fc6950dc74efc5d6bee4ee7e35d46d65562beef736e9",
+      "toffoli_per_call": 286,
+      "qubits": 127
+    },
+    {
+      "k": 3,
+      "sha256": "873dffe724f6cf4ffaa76570702b9f5050685e869d35b3ea994378608b9803c9",
+      "toffoli_per_call": 286,
+      "qubits": 127
+    },
+    {
+      "k": 4,
+      "sha256": "bda33d0f62f301e0c07bf54b59525ae35728320de255555fd6ea3f8a97e7d968",
+      "toffoli_per_call": 263,
+      "qubits": 127
+    },
+    {
+      "k": 5,
+      "sha256": "550fc63afc2f283d5c692ecb673ade6c395e244266a68ef9002eb883589d2a2d",
+      "toffoli_per_call": 263,
+      "qubits": 127
+    },
+    {
+      "k": 6,
+      "sha256": "cf18f63d18f523be9b328375623c378713f1ab82fb07b0ecb08d00d36e63178d",
+      "toffoli_per_call": 263,
+      "qubits": 127
+    },
+    {
+      "k": 7,
+      "sha256": "e10ae07b2bb844b4f013e1b756045233be9b7c6db765d1d7aa453bc61ba3a558",
+      "toffoli_per_call": 263,
+      "qubits": 127
+    },
+    {
+      "k": 8,
+      "sha256": "2d461781aa715d34e9c74fb45be5a5efd84e40e073e884cc12b3f33fa273ba8e",
+      "toffoli_per_call": 261,
+      "qubits": 127
+    },
+    {
+      "k": 9,
+      "sha256": "7605223c9c66f36d0458b2a8f8a543956ac9298e4840f381c8dace50ebace93c",
+      "toffoli_per_call": 263,
+      "qubits": 127
+    },
+    {
+      "k": 10,
+      "sha256": "cad76ad08b8ed31902b39b0e7a3dca0eb97913199f1b5e99cbc1b3789c20f6b1",
+      "toffoli_per_call": 261,
+      "qubits": 127
+    },
+    {
+      "k": 11,
+      "sha256": "f86245868393ff372d2d6234c99f93d0bf8731d847dfcab37c705d8ab430834f",
+      "toffoli_per_call": 263,
+      "qubits": 127
+    },
+    {
+      "k": 12,
+      "sha256": "9d7e45e900d769bd9e12b9e21bcdd7fac1792df6e9084d7290b7bb35dda4abe0",
+      "toffoli_per_call": 259,
+      "qubits": 127
+    },
+    {
+      "k": 13,
+      "sha256": "5e078606d3c35f39560bfe7b5bee0622b268b40402ce37c7d9787d1d2428ec7a",
+      "toffoli_per_call": 262,
+      "qubits": 127
+    },
+    {
+      "k": 14,
+      "sha256": "6fb669a4758d43b694c3a6fafc4a0fca6c1c19541adb15d15b8c85aaeb500a35",
+      "toffoli_per_call": 259,
+      "qubits": 127
+    }
+  ],
+  "npz_sha256": "de3e92bae3cb8c805b0fefa89e4999089245a6eaf578b8a31b5f3aed1bd1b897",
+  "real_word_prefix_sha256": "0698a4f204fc7c5d60d684bfa8dc3f3eaabd76ad03d951f15433545f63785341",
+  "baseline_npz_sha256": "ead5e12ace0d7f7b236128f15cd5bcacf35439ca4fc2a58e2253758e865ee45e",
+  "changed_loaders": [],
+  "changed_batches": [],
+  "tree_edges_changed": false
+}

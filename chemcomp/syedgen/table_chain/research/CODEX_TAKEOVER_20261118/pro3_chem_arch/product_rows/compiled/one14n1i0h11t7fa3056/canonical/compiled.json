@@ -1,0 +1,33 @@
+{
+  "copyright": "Copyright 2026 Syed Asad Ali. Licensed under Apache-2.0. Credits: Syed Asad Ali, working with a team of AI agents (GPT-6 Astra Pro, Gemini 4 Argon, Fable 5.2, Mythos 5.2 and Opus 5.5), with Claude Science supporting the research.",
+  "label": "[measured] independent canonical release-emitter compile and both phase proofs, gates and digest audited from the serialized binary",
+  "k": 14,
+  "toffolis": 258,
+  "width": 127,
+  "source_sha": "372ea5cdb863e41a277abbf84831d1bb560d1b5c8569ec0f8fc09b68b70d491e",
+  "binary_sha": "5b9ad036220c6248288929ac63d7cb762a584419729a1e67fa2e9a80e4ca18f0",
+  "plan_sha": "d188c0b135903961bf5f5b103b7125240e5eb630d2e3fbb9be4cc4214f07e3a8",
+  "proof": [
+    {
+      "loader": 14,
+      "direction": "previous_to_current",
+      "addresses": 1220,
+      "independent_HMR_variables": 74,
+      "all_phase_coefficients_zero": true,
+      "toffoli_count": 258,
+      "source_sha256": "372ea5cdb863e41a277abbf84831d1bb560d1b5c8569ec0f8fc09b68b70d491e"
+    },
+    {
+      "loader": 14,
+      "direction": "current_to_previous",
+      "addresses": 1220,
+      "independent_HMR_variables": 74,
+      "all_phase_coefficients_zero": true,
+      "toffoli_count": 258,
+      "source_sha256": "372ea5cdb863e41a277abbf84831d1bb560d1b5c8569ec0f8fc09b68b70d491e"
+    }
+  ],
+  "earlier_emitter_binary": "35baf5750fc8b778043a2c482da82648595e1c78670d0ede0faa8410f5b09ac1",
+  "emitter_sha": "e796fb89a727303e258a60d21dff5c33642835d4c3e54867a454252c98945ced",
+  "stream_sha": "074807f37a58fb69e0c4ce7a36a01fa690daf9ac32a69a030b64dc28f2a2d614"
+}

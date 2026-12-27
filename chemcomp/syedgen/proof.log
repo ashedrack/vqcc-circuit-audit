@@ -1,0 +1,13 @@
+Copyright 2026 Syed Asad Ali. Licensed under Apache-2.0. Credits: Syed Asad Ali, working with a team of AI agents (GPT-6 Astra Pro, Gemini 4 Argon, Fable 5.2, Mythos 5.2 and Opus 5.5), with Claude Science supporting the research.
+{"label": "[modelled] limits and estimate", "cap_mib": 950, "estimate_mib": 330, "timeout_s": 110.0, "RLIMIT_AS": "current limit exceeds maximum limit", "argv": ["arch", "-arm64", "/Users/asad.ali/Quantum-Kaggle/.venv/bin/python", "/Users/asad.ali/Quantum-Kaggle/research/CODEX_TAKEOVER_20261118/pro3_chem_arch/product_rows/release/gauge_single_1/verification/prove_loader_branches.py", "/Users/asad.ali/Quantum-Kaggle/research/CODEX_TAKEOVER_20261118/pro3_chem_arch/product_rows/release/gauge_single_1/sources", "/Users/asad.ali/Quantum-Kaggle/research/CODEX_TAKEOVER_20261118/pro3_chem_arch/product_rows/release/gauge_single_1/submission.npz", "/Users/asad.ali/Quantum-Kaggle/research/CODEX_TAKEOVER_20261118/pro3_chem_arch/product_rows/release/gauge_single_1/all_branch_proof.json"]}
+{
+  "status": "PASS",
+  "assumption": "Previous-batch ruling: each loader is required on its two legal endpoints.",
+  "method": "Exact Boolean truth tables and independent symbolic HMR phase coefficients.",
+  "circuits": 15,
+  "directions_per_circuit": 2,
+  "addresses": 1220,
+  "all_HMR_outcomes": true,
+  "angles_toffoli_per_pass": 4028
+}
+{"label": "[measured]", "status": 0, "seconds": 0.5326280830195174, "peak_mib": 43.859375, "stop": null}

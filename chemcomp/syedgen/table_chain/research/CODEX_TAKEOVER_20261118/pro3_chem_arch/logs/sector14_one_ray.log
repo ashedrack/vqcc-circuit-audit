@@ -1,0 +1,9 @@
+Copyright 2026 Syed Asad Ali. Licensed under Apache-2.0. Credits: Syed Asad Ali, working with a team of AI agents (GPT-6 Astra Pro, Gemini 4 Argon, Fable 5.2, Mythos 5.2 and Opus 5.5), with Claude Science supporting the research.
+{"label": "[modelled] limits and estimate", "cap_mib": 2450, "estimate_mib": 1300, "timeout_s": 130.0, "RLIMIT_AS": "current limit exceeds maximum limit", "argv": ["arch", "-arm64", "/Users/asad.ali/Quantum-Kaggle/.venv/bin/python", "product_rows/ray_bank.py", "one14n1i0h11t7fa3056"]}
+[measured] ray full 0.004502951522368681 0 False e1,e2 mHa2 406.6660848047613 399.9974000042253 gap 3.914898050000147 lambda 46.94235236922226
+[measured] ray full 0.004502951522368681 0 True e1,e2 mHa2 411.3819901397396 399.9974000042253 gap 3.9148980500000334 lambda 46.94257984261265
+[measured] ray full 0.004502951522368681 1 False e1,e2 mHa2 406.6611444864856 399.9974000042253 gap 3.914898050000261 lambda 46.942352552437114
+[measured] ray full 0.004502951522368681 1 True e1,e2 mHa2 411.20546975465845 399.9974000042253 gap 3.914898049999806 lambda 46.94257557084284
+[measured] ray full 0.004502951522368681 0.5 False e1,e2 mHa2 406.66344944686756 399.9974000042253 gap 3.914898050000147 lambda 46.94235245897985
+[measured] ray full 0.004502951522368681 0.5 True e1,e2 mHa2 411.29342540060924 399.9974000042253 gap 3.9148980500000334 lambda 46.942577715529325
+{"label": "[measured]", "status": 0, "seconds": 4.752189249964431, "peak_mib": 810.28125, "stop": null}

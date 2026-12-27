@@ -1,0 +1,9 @@
+Copyright 2026 Syed Asad Ali. Licensed under Apache-2.0. Credits: Syed Asad Ali, working with a team of AI agents (GPT-6 Astra Pro, Gemini 4 Argon, Fable 5.2, Mythos 5.2 and Opus 5.5), with Claude Science supporting the research.
+{"label": "[modelled] limits and estimate", "cap_mib": 1650, "estimate_mib": 600, "timeout_s": 175.0, "RLIMIT_AS": "current limit exceeds maximum limit", "argv": ["arch", "-arm64", "/Users/asad.ali/Quantum-Kaggle/.venv/bin/python", "row_importance/screens.py", "one14n1i0h11t7fa3056", "one14n1i1h11t7fbb751", "one14n1i2h11t7f07377"]}
+[measured] one14n1i0h11t7fa3056 sample lower mHa 0.8156708232981761
+[measured] one14n1i0h11t7fa3056 span lower 11.99081725180784 rank lower 13.857130408312644 rank upper relaxation 13.863886350818863
+[measured] one14n1i1h11t7fbb751 sample lower mHa 0.8156585407618326
+[measured] one14n1i1h11t7fbb751 span lower 11.990897473785123 rank lower 13.857200983030856 rank upper relaxation 13.863956992649719
+[measured] one14n1i2h11t7f07377 sample lower mHa 0.8156731187142845
+[measured] one14n1i2h11t7f07377 span lower 11.991386394686153 rank lower 13.857619073169287 rank upper relaxation 13.86437479376393
+{"label": "[measured]", "status": 0, "seconds": 4.005992416990921, "peak_mib": 485.03125, "stop": null}

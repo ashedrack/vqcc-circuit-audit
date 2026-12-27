@@ -587,3 +587,135 @@ D. J width joint choice with workspace tradeoff (W <= 117-7J).
 - chem maoxin lineage 244.11M (XOR-arbitrary PASS, official verifier).
 - dqi 3bfc0146 zero-error (unchanged). submission.zip = submission34.zip backup.
 - 4 submissions remaining today. Score TBD in web UI (API 403).
+
+## 2026-12-28 — measured dead ends consolidated, alignment hypothesis CORRECTED
+
+### Batch cost structure corrected (decompile_stats.json re-measured)
+- Per-batch AND-counts: expensive {0:245, 1:240, 5:240, 7:240, 11:239}, cheap ten at 199-205.
+- NOT a multiple-of-3 alignment pattern (batch 0 expensive, 3/6/9/12 cheap). The earlier
+  "angle-triple alignment" framing was wrong. Split is bimodal and data-intrinsic.
+- Raw delta popcounts do NOT explain the split (expensive batches 20.9-22.0k, cheap 21.3-21.6k
+  — if anything inverse). The variance lives in algebraic factorability, not density.
+
+### Dead ends now measured (do not re-pursue)
+1. Direct DAG dedup/CSE: zero redundant nodes (rank 245/245).
+2. Annealing on span-distance: flat landscape, negative.
+3. Don't-care completion to reduce ANF weight: PROVEN USELESS structurally — every DC cell
+   has address-bit 10 set, so monomials without variable 10 (~half) are completion-immune.
+   Measured: 35,886 vs 35,830 zero-completion — no gain.
+4. FLAT greedy product-cover (kernel.py/kernel2.py, l3 run): 97 products of <=3-literal
+   affine forms covered only 1,162/35,830 monomial slots then stalled (best gain 106->4).
+   WHY: deployed covers ~146 monomials/product — impossible for flat products of small
+   affine forms (max expansion ~10-16 monomials). Deployed products are ANDs of affine
+   forms OVER PRIOR PRODUCTS (78% of operands) — deep circuit, expands to hundreds of
+   monomials in address space. Flat covering CANNOT reproduce deep construction. l4 run
+   (<=4 literals) launched as final confirmation.
+
+### Remaining viable paths (ranked)
+1. DEEP synthesis: candidate affine forms over inputs + prev-batch outputs + prior chosen
+   products, expansions computed by substitution into address-monomial space. This matches
+   the deployed architecture. The real build — multi-hour.
+2. Algebraic rewriting of deployed DAGs (lavrentev extracted machinery in chemcomp/rewrite/
+   extracted.py): sparse_sweep/lavrentev_sweep verified-correct resynthesis of affine CX
+   blocks with deferred wire labels + echo product-copy + exact audit harness. Missing:
+   the driver logic for Toffoli reduction (extraction partial).
+3. Gauge/permutation transformations measured against synthesis cost once (1) exists.
+
+## 2026-12-28 — v43-equivalent portfolio verified and SUBMITTED (ref 60551765)
+- Source: goodpjw2008/qcc-past-the-one-norm-kink-lb-33-9814 output zip (dl/goodpjw3398_out/).
+- All three components PASS official verifiers locally before submission:
+  invsqrt 124b6f0b = 58,543.46 (33 rot, 1387.16 T/shot, margin 0.9987 vs 1.0 fail);
+  chem = 243,616,337 (3,207 T/pass, Kirill Tymchishin V27 rebuilds + Borrun C10 batches 5/10/14,
+  table lam 46.86209255175157, differs from deployed at 2,005/91,425 words);
+  dqi 316ce3d9 = 304.33e9 (Mingkang Yan beam-searched XOR networks, zero errors default salt,
+  effective error rate 8.66e-4 — family-wide property, same risk profile as prior submissions).
+- Local GM arithmetic reproduces 33.98 exactly. Loader CCX counts per batch:
+  [243,238,204,199,204,238,204,238,204,198,198,238,204,199,198] total 3207.
+- RESEARCH NOTE: v43's loader gains are small hand rewrites of the SAME architecture
+  (1-2 CCX per batch) — consistent with tight-DAG finding; confirms incremental ceiling ~3.2k
+  for edit-based approaches. Deep synthesis remains the only path to <2,500.
+
+## 2026-12-28 (pm) — expansion substrate VALIDATED; deployed row permutation confirmed
+- profile_dag.py expands deployed batch-0 AND-DAG into 2048-cell monomial space by
+  substitution (nodes in creation order, Boolean-ring polymul, w-atoms vanish).
+- Construction profile measured: mean expansion 307 monomials/product (median 120, max 1093),
+  DEPTH mean 30 max 58 — heavily deep construction. 146 monomial-slots/product confirmed exactly.
+- l4 flat-cover confirmation DEAD: 96 products stall at residual 34,665/35,830. Flat is closed.
+- VALIDATION: 1219/1219 batch-0 row delta-vectors (batch0 XOR 0, NOT cyclic batch14) found among
+  the expanded function's 2048 selection-cell values — expansion machinery proven correct.
+- Position-wise match FAILS but vector-set match is exact => the deployed compiler PERMUTES
+  table rows across selection addresses (free-label design lever confirmed exploited).
+  Next: recover the permutation pi explicitly (row a -> selection value) — gives the exact
+  care-cell truth tables the deployed synthesis actually solved, the real comparison baseline
+  for our synthesizer, and pi itself as a permutation-search starting point.
+
+## 2026-12-28 — relation-space compiler integrated; J-width dead; batch hardness data-intrinsic
+- Bundle integrated: paired_rank/relation_rank/dual/partition machinery in chemcomp/, smoke PASS.
+- Compliant baseline scan (quick): 3,725 T/pass. v43 = 3,207 (XOR-violating). Certified compliant = 3,682.
+- Expensive batches {0,1,5,7,11} IDENTICAL across deep-deployed and flat-paired-rank architectures
+  => batch hardness is data-intrinsic (angle column content), not architectural.
+- J-WIDTH DEAD (measured): J=6 costs 4,688/pass vs J=5 3,740 — mixed-tensor ranks scale
+  superlinearly in output count, defeating high-cache amortization. J=9 infeasible (workspace).
+  Do not re-pursue batch widening in the paired-rank architecture.
+- High-bit monomial cache ~69 T/batch is 25-29% fixed tax of the flat architecture.
+- Next: deep kernel sweep (expand/transpose/seeds), row-permutation gauge (compliant: permute
+  npz vector indices and table rows together — verifier-evaluated metrics invariant).
+
+## 2026-12-28 (late pm) — compliant pipeline PROVEN end-to-end; structural floors measured
+- SUBMISSION 60551765 SCORED 33.98137 — exactly as projected. Floor secured at public frontier.
+- Emission pipeline verified: plan_batch -> emit -> audit_xor_exact PASS (batch 2: 236 T,
+  exact over all 2^35 initial word states x 1219 addresses, measurement-independent).
+- COST DECOMPOSITION (paired-rank, lb4): high cache 69 + low cache 11 + products 192 = 272.
+  Per-direction tensor rank EXACTLY 15/15 saturated (data statistically random within directions).
+  Cheap/expensive batch difference = output-direction redundancy only (23-24 vs 30 of 35 independent).
+  Cost ≈ 80 + rank_sum/2; relation kernel shares generators across directions (192->156 products).
+- Row-permutation probe: random perms UNIFORMLY worse (320 vs 272 batch-2, zero variance) —
+  natural row order carries real structure; naive permutation dead, guided search open but flat.
+- Deep kernel sweep killed after 40min marginal returns (best improvements ~192->152 products,
+  projected total ~3,550-3,650 vs certified compliant 3,682 — marginal, still >> v43 3207 violating).
+- STRATEGIC VERDICT: flat compliant architecture floor ~3,500-3,700/pass CANNOT reach v43 3,207,
+  let alone 2,189. Deep compliant synthesis (products of products, XOR-compliant) is open research
+  with no known scalable algorithm — the construction requires global algebraic planning
+  (rank-distance stays 34/35 until completion even in deployed circuits).
+- FORK for user decision: (a) deep compliant chem research [multi-day, uncertain], (b) invsqrt/dqi
+  engineering track [deterministic gains], (c) factorization-shape/non-loader half optimization
+  (inner state prep 4,137T + Givens 1,950T + outer 335T = 6,422T per block untouched so far).
+
+## 2026-12-28 — shape economics mapped; execution plan for (b)+(c)
+- Cost model fully analytical (scoreinfra/costs_prepare.py). cost = lambda_eff × T_total × Q_total exactly.
+- Shape sensitivity vs fixed T 6,422 (inner 4,137 dominates):
+  C45->35: -10.6% | C45->25: -23.4% | B127->64: -19.1% | R9->8: -4.3% | brot7->6: -2.6% | brot7->5: -7.3%
+  R10: +8.6% (worse). C is the dominant lever, then B.
+- Validation: inner/givens formulas reproduce verifier numbers exactly (4,137/1,950).
+- THE TRADE: all shape reductions degrade fit expressiveness; error gates saturated (zero slack)
+  => every shape move needs quantization-aware refit. Machinery: dfthcsos/compress.py chain
+  (drop-weakest + exact pair-merge + copy-truncate + L-BFGS refit), wrefit.py, lambda_stage.py.
+  NOTE: compress.py is wired for the ORIGINAL (65,60,60) baseline, not v43's (9,127,45) shape —
+  needs rewiring for v43 truncation experiments.
+- Evaluating error response requires verifier plumbing: evaluate_dfthc_angle_words needs
+  w_b_rho_c, W_rho_c, S, beta_1, ref, energy_upper from competition fixed data.
+
+## 2026-12-28 — chem shape track calibration: NEGATIVE (measured, C45→C44)
+User-directed calibration experiment before committing to full compression chain.
+- `chemcomp/calib_c44.py`: exact pipeline — decode u from v43 angle words, packed-pair
+  error2 validated == verifier error_2 bit-exactly, drop weakest ensemble column
+  (importance = sum_r |x_rc|^4), L-BFGS refit of continuous w with angles frozen.
+- RESULT: raw drop ~308 mHa; refit stalls at 23.2 mHa (cap 20) after 300 L-BFGS steps;
+  error_1 explodes to 0.51 (W unrefit); lambda_eff 46.86 -> 65.90 (+40%).
+- Verifier-exact cost-model scan (heuristic_costs): per-column C reduction saves only
+  81 T/pass fixed (1.3%, ~0.85% of total incl. loaders). C45→35 = −12.4% fixed T.
+  B is at optimum (B129 padding RAISES cost: temp 287→303, T up). brot8: T −16% but
+  temp qubits 287→574 — net T×Q much worse. brot6: T −4.7% at same Q (quant err ×2).
+- Combined verdict: shape track economics are broken — tiny per-step gains, first step
+  already fails continuous refit with frozen angles. Joint (U,W) progressive-quantize
+  refit is the only untested variant (multi-day, low P(success) since gates exactly
+  saturated). CLOSED unless deep-synthesis fails AND nothing else remains.
+- Lambda explosion mechanism now understood: lambda_h2 = 1/4 sum (|w|_1 + |w_B|)^2 —
+  fewer copies must carry the same operator -> per-copy one-norms grow -> quadratic inflation.
+  Any shape reduction must fight this term, not just fit error.
+
+## invsqrt scoping facts (verifier spec)
+- x is 22 bits, must be restored; zero scratch qubits theoretically minimum 22q.
+- 36q deployed = x(22) + 14 scratch. 32q target = 10 scratch bits. Nov-20 proof: 36 is
+  information-theoretic floor for THIS dataflow (union over 48 histories, ~2,800 ops all-36-live).
+  Only escapes: lane-split conditioned routing or new low-working-set pipeline (weeks-scale).

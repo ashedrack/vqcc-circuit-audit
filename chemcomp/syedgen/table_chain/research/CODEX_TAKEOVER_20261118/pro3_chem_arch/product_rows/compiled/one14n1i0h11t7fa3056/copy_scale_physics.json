@@ -1,0 +1,18 @@
+{
+  "copyright": "Copyright 2026 Syed Asad Ali. Licensed under Apache-2.0. Credits: Syed Asad Ali, working with a team of AI agents (GPT-6 Astra Pro, Gemini 4 Argon, Fable 5.2, Mythos 5.2 and Opus 5.5), with Claude Science supporting the research.",
+  "label": "[measured] direct chemistry kernel at fixed one-body contractions with per-copy rescaling",
+  "metrics": {
+    "lambda_eff": 46.941452615331784,
+    "error_1": 0.01999998800000085,
+    "error_2": 0.019999987985040706,
+    "E_gap": 3.91489800310228,
+    "Lambda": 283.3824020771257,
+    "gap_in_domain": true
+  },
+  "physical_caps": true,
+  "T": 14718,
+  "Q": 427,
+  "score_at_measured_TQ": 295007595.9259775,
+  "candidate_sha": "daa0e8f8631b4a575c5acd37fe6de887adb8960d1483c94abc0e20dc9983fe6e",
+  "source_npz_sha": "8c574440d6f35f62baa1479e22eed6e769db06c1c5db144cb1a7b4cf3f96674e"
+}

@@ -1,0 +1,60 @@
+Copyright 2026 Syed Asad Ali. Licensed under Apache-2.0. Credits: Syed Asad Ali, working with a team of AI agents (GPT-6 Astra Pro, Gemini 4 Argon, Fable 5.2, Mythos 5.2 and Opus 5.5), with Claude Science supporting the research.
+{"label": "[modelled] limits and estimate", "cap_mib": 2800, "estimate_mib": 1550, "timeout_s": 150.0, "RLIMIT_AS": "current limit exceeds maximum limit", "argv": ["arch", "-arm64", "/Users/asad.ali/Quantum-Kaggle/research/chem_brot7_20261112/.venv/bin/python", "-m", "dfthcsos.verify", "/Users/asad.ali/Quantum-Kaggle/research/CODEX_TAKEOVER_20261118/pro3_chem_arch/product_rows/release_checks/gauge_single_1/flat", "--salt", "pro3-sector-20261118"]}
+/Users/asad.ali/Quantum-Kaggle/data/competition/verifiers/dfthcsos/scoreinfra/dfthc_math.py:185: RuntimeWarning: divide by zero encountered in matmul
+  overlaps = np.abs(qrom_eigenvectors @ ideal_eigenvector_columns)
+/Users/asad.ali/Quantum-Kaggle/data/competition/verifiers/dfthcsos/scoreinfra/dfthc_math.py:185: RuntimeWarning: overflow encountered in matmul
+  overlaps = np.abs(qrom_eigenvectors @ ideal_eigenvector_columns)
+/Users/asad.ali/Quantum-Kaggle/data/competition/verifiers/dfthcsos/scoreinfra/dfthc_math.py:185: RuntimeWarning: invalid value encountered in matmul
+  overlaps = np.abs(qrom_eigenvectors @ ideal_eigenvector_columns)
+{
+  "status": "PASS",
+  "score": 295006518.9699476,
+  "lambda_eff": 46.94128125065797,
+  "toffoli_count": 14718.0,
+  "num_qubits": 427,
+  "brot": 8,
+  "batch_size": 5,
+  "num_circuits": 15,
+  "reaction_depth": 168,
+  "num_ops": 293505,
+  "verified_shots": 78080,
+  "submission_sha256": "e3dd5a3eb24b6947efd225b9973d9a71d15c540a3c341450589da667325e5275",
+  "resources": {
+    "brot": 8,
+    "keep_bits": 10,
+    "angles_toffoli_per_pass": 4028.0,
+    "angles_toffoli": 8056.0,
+    "angles_qubits": 128,
+    "angles_selection_qubits": 11,
+    "angles_persistent_qubits": 40,
+    "angles_temporary_qubits": 77,
+    "outer_state_prep_toffoli": 317,
+    "inner_state_prep_toffoli": 4095,
+    "givens_rotations_toffoli": 2250,
+    "outer_state_prep_persistent_qubits": 40,
+    "outer_state_prep_temporary_qubits": 90,
+    "outer_state_prep_qubits": 130,
+    "inner_state_prep_persistent_qubits": 44,
+    "inner_state_prep_temporary_qubits": 303,
+    "inner_state_prep_qubits": 347,
+    "heuristic_persistent_qubits": 84,
+    "heuristic_temporary_qubits": 303,
+    "heuristic_toffoli": 6662,
+    "heuristic_qubits": 387,
+    "persistent_qubits": 124,
+    "temporary_qubits": 303,
+    "toffoli": 14718.0,
+    "qubits": 427,
+    "angles_within_cap": true
+  },
+  "metrics": {
+    "error_1": 0.019999988000000402,
+    "error_2": 0.019999987999999996,
+    "Lambda": 283.3803473457996,
+    "E_SOS": -22144.188248003,
+    "E_gap": 3.914898003000417,
+    "lambda_eff": 46.94128125065797,
+    "gap_in_domain": true
+  }
+}
+{"label": "[measured]", "status": 0, "seconds": 6.7504542079987, "peak_mib": 1392.53125, "stop": null}

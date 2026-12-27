@@ -1,0 +1,18 @@
+Copyright 2026 Syed Asad Ali. Licensed under Apache-2.0. Credits: Syed Asad Ali, working with a team of AI agents (GPT-6 Astra Pro, Gemini 4 Argon, Fable 5.2, Mythos 5.2 and Opus 5.5), with Claude Science supporting the research.
+{"label": "[modelled] limits and estimate", "cap_mib": 1400, "estimate_mib": 370, "timeout_s": 210.0, "RLIMIT_AS": "current limit exceeds maximum limit", "argv": ["arch", "-arm64", "/Users/asad.ali/Quantum-Kaggle/.venv/bin/python", "product_rows/single_site.py", "14", "--sites", "2", "--light", "34", "--n", "14"]}
+[measured] localized witness unit14p2l34s1n1.json light blocks [11, 65] sectors 1 0
+[measured] localized witness unit14p2l34s1n5.json light blocks [11, 65] sectors 0 4
+[measured] localized witness unit14p2l34s1n7.json light blocks [11, 65] sectors 3 0
+[measured] localized witness unit14p2l34s1n10.json light blocks [11, 65] sectors 2 4
+[measured] localized witness unit14p2l34s1n13.json light blocks [29, 65] sectors 3 4
+[measured] localized witness unit14p2l34s1n14.json light blocks [11, 65] sectors 2 0
+[measured] localized witness unit14p2l34s1n15.json light blocks [29, 65] sectors 3 0
+[measured] localized witness unit14p2l34s1n16.json light blocks [11, 29] sectors 1 3
+[measured] localized witness unit14p2l34s1n20.json light blocks [11, 29] sectors 0 3
+[measured] localized witness unit14p2l34s1n22.json light blocks [5, 11] sectors 3 4
+[measured] localized witness unit14p2l34s1n24.json light blocks [11, 31] sectors 0 1
+[measured] localized witness unit14p2l34s1n28.json light blocks [5, 11] sectors 0 4
+[measured] localized witness unit14p2l34s1n34.json light blocks [5, 11] sectors 2 4
+[measured] localized witness unit14p2l34s1n37.json light blocks [11, 65] sectors 0 3
+[measured] sites 2 candidates 1275 hits retained 14 max span 368 max paired rank 368
+{"label": "[measured]", "status": 0, "seconds": 2.268057166947983, "peak_mib": 163.03125, "stop": null}
